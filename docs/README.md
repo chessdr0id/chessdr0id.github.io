@@ -1,11 +1,12 @@
 # chessdr0id wiki
 
-Static wiki with hardware and community software references for harpia (moto g4 play) and bangkk (moto g84 5g).
+Static wiki with hardware and community software references for harpia (moto g4 play), athene (moto g4 / g4 plus), and bangkk (moto g84 5g).
 
 ## pages
 
 - `index.html`: device catalog and overview.
 - `devices/harpia.html`: moto g4 play specifications and support history.
+- `devices/athene.html`: moto g4 / g4 plus specifications and development references.
 - `devices/bangkk.html`: moto g84 5g specifications and references.
 - `style.css` e `app.js`: layout responsivo e XML-driven device catalog.
 - `downloads/device/devices.xml` e `devices_info.xml`: device list, metadata, and published file list.
