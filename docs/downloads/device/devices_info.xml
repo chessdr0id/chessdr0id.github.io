@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<devices>
+  <device id="harpia">
+    <name>Motorola Moto G4 Play</name>
+    <model>XT1600, XT1601, XT1602, XT1603, XT1604, XT1607</model>
+    <year>2016</year><arch>armv7</arch><api>24–25</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/harpia.png</image>
+    <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
+    <release version="1.0" date="2026-12-13" build="chess1.0-20261213-NIGHTLY-harpia">
+      <file name="chessdr0id-1.0-20261213-harpia.zip" type="system package" sha256="7626cf7fbd4d5395d45b261f7bbe3c20b12a664be62c0ab2f11b073edd452c9e" />
+      <file name="chessdr0id-1.0-20261213-harpia-uninstall.zip" type="uninstaller" sha256="fe6a04b5c9e732e01b708e63615a9b9db2409436a4d32b80fcb68ba6ae993e0e" />
+    </release>
+  </device>
+  <device id="bangkk">
+    <name>Motorola Moto G84 5G</name>
+    <model>XT2347-1, XT2347-2</model>
+    <year>2023</year><arch>arm64</arch><api>33</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/bangkk.png</image>
+    <description>Snapdragon 695 · 8/12 GB RAM · 6.5-inch 120 Hz pOLED</description>
+  </device>
+</devices>
