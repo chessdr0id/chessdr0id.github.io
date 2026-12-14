@@ -64,8 +64,9 @@
         const model = text(item, 'model');
         const image = text(item, 'image');
         const description = text(item, 'description');
+        const maintainer = text(item, 'maintainer');
         const releases = item.querySelectorAll('release').length;
-        return `<a class="device-card" href="devices/${safe(id)}.html"><div class="card-visual ${id === 'bangkk' ? 'bangkk-visual' : 'harpia-visual'}"><img src="${safe(image)}" alt="${safe(name)}" loading="lazy"><span class="tag ${releases ? 'current' : ''}">${releases ? 'downloads available' : 'coming soon'}</span></div><div class="card-copy"><div class="card-title"><div><h3>${safe(name)}</h3><p>motorola · ${safe(text(item, 'year'))}</p></div><span class="arrow">↗</span></div><div class="codename">codename <code>${safe(id)}</code> · ${safe(model)}</div><div class="card-specs"><span>${safe(description)}</span></div></div></a>`;
+        return `<a class="device-card" href="devices/${safe(id)}.html"><div class="card-visual harpia-visual"><img src="${safe(image)}" alt="${safe(name)}" loading="lazy"><span class="tag ${releases ? 'current' : ''}">${releases ? 'downloads available' : 'coming soon'}</span></div><div class="card-copy"><div class="card-title"><div><h3>${safe(name)}</h3><p>motorola · ${safe(text(item, 'year'))}</p></div><span class="arrow">↗</span></div><div class="codename">codename <code>${safe(id)}</code> · ${safe(model)}</div><div class="card-specs"><span>${safe(description)}</span>${maintainer ? `<span>maintainer ${safe(maintainer)}</span>` : ''}</div></div></a>`;
       }).join('') || '<p>No devices are listed.</p>';
     } catch (error) {
       grid.innerHTML = `<p class="notice warn">Could not load the device catalog: ${safe(error.message)}.</p>`;
@@ -120,13 +121,14 @@
         const name = safe(text(item, 'name'));
         const image = safe(text(item, 'image'));
         const model = safe(text(item, 'model'));
+        const maintainer = safe(text(item, 'maintainer'));
         const links = files.map((file) => {
           const fileName = file.getAttribute('name');
           const href = new URL(`${encodeURIComponent(id)}/${encodeURIComponent(fileName)}`, deviceUrl).href;
           const digest = file.getAttribute('sha256');
           return `<li><a class="download-button" href="${href}" download>Download ${safe(file.getAttribute('type'))}<span>↓</span></a><div class="file-info"><strong>${safe(fileName)}</strong>${digest ? `<small>SHA-256: <code>${safe(digest)}</code></small>` : ''}</div></li>`;
         }).join('');
-        return `<section class="download-device" id="${safe(id)}"><div class="download-device-head"><img src="${image}" alt="${name}" loading="lazy"><div><p class="eyebrow">${safe(id)}</p><h2>${name}</h2><p>${model}</p></div></div>${links ? `<ul class="download-files">${links}</ul>` : '<p class="small">No downloads are available for this device yet.</p>'}</section>`;
+        return `<section class="download-device" id="${safe(id)}"><div class="download-device-head"><img src="${image}" alt="${name}" loading="lazy"><div><p class="eyebrow">${safe(id)}</p><h2>${name}</h2><p>${model}</p>${maintainer ? `<p class="small">maintainer ${maintainer}</p>` : ''}</div></div>${links ? `<ul class="download-files">${links}</ul>` : '<p class="small">No downloads are available for this device yet.</p>'}</section>`;
       }).join('') || '<p>No devices are listed.</p>';
     } catch (error) {
       catalog.innerHTML = `<p class="notice warn">Could not load downloads: ${safe(error.message)}.</p>`;

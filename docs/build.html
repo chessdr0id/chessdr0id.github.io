@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to build chessdr0id recovery packages with chessbu1ld.">
+  <title>Build guide — chessdr0id wiki</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">c.</span><span>chessdr0id<span class="muted"> wiki</span></span></a><nav><a href="index.html">devices</a><a href="downloads/">downloads</a><a class="active" href="build.html">build</a><a href="index.html#about">about</a></nav></header>
+<main class="layout">
+  <aside class="sidebar"><p class="eyebrow">community wiki</p><h2>build</h2><a class="side-link" href="index.html">all devices</a><a class="side-link" href="devices/harpia.html">moto g4 play <code>harpia</code></a><a class="side-link" href="devices/athene.html">moto g4 / g4 plus <code>athene</code></a><a class="side-link" href="devices/osprey.html">moto g (2015) <code>osprey</code></a><a class="side-link" href="devices/surnia.html">moto e lte (2015) <code>surnia</code></a><a class="side-link" href="devices/otus.html">moto e 3g (2015) <code>otus</code></a><a class="side-link" href="devices/merlin.html">moto g3 turbo <code>merlin</code></a><a class="side-link" href="devices/lux.html">moto x play <code>lux</code></a><a class="side-link selected" href="build.html">build guide</a><div class="side-note">from source to zip<br>chessbu1ld</div></aside>
+  <article class="content"><div class="crumb"><a href="index.html">wiki</a> <span>/</span> build</div>
+    <section class="section-head"><div><p class="eyebrow">from source to zip</p><h2>build guide</h2></div></section>
+    <div class="prose">
+      <h2>before you start</h2>
+      <p>chessbu1ld builds on x86_64 Linux or ARM64 Termux. The host needs Java 21 (<code>keytool</code>), <code>aapt2</code>, <code>apksigner</code>, ImageMagick, and the usual archive tools. Run the dependency check before the first build:</p>
+      <pre><code>git clone https://github.com/chessdr0id/chessbu1ld
+cd chessbu1ld
+./build.sh --doctor</code></pre>
+      <p>On x86_64 the Android NDK is downloaded to <code>temp/</code> on the first build. On Termux the build uses clang with ndk-multilib and the vendored chessutils sources.</p>
+
+      <h2>build a device</h2>
+      <p>Each profile lives in <code>&lt;codename&gt;/chess.sh</code>. Build one device or all of them:</p>
+      <pre><code>./build.sh harpia
+./build.sh athene
+./build.sh osprey
+./build.sh surnia
+./build.sh otus
+./build.sh merlin
+./build.sh lux
+./build.sh all</code></pre>
+      <p>The 1.0 profiles target Android API 24–25, so use a compatible ROM (LineageOS 14.1). Version 2.0 requires API 26–27 and is outside the current profile range.</p>
+
+      <h2>theme overlays (optional)</h2>
+      <p>Add <code>--build-overlays</code> to compile the SystemUI clock/status bar RROs on the host and bundle them into <code>/system/overlay</code>:</p>
+      <pre><code>./build.sh lux --build-overlays</code></pre>
+      <p>The recovery installer only copies the APKs. Building them requires <code>aapt2</code>, <code>apksigner</code>, <code>keytool</code>, and <code>android.jar</code>; the jar is downloaded once and cached in <code>temp/framework/</code>. Set <code>CHESS_ANDROID_JAR</code> to use a local copy, or <code>CHESS_KEYSTORE</code>/<code>CHESS_KEYSTORE_PASS</code>/<code>CHESS_KEY_ALIAS</code> to reuse a signing key.</p>
+
+      <h2>output</h2>
+      <p>The recovery package is written to <code>build/chessdr0id-&lt;version&gt;-&lt;date&gt;-&lt;codename&gt;.zip</code>, next to its SHA-256 file and JSON manifest. When enabled, the uninstall package is <code>...-uninstall.zip</code> and the bootanimation is <code>...-bootanimation.zip</code> (plus a preview GIF).</p>
+
+      <h2>install</h2>
+      <p>Install the compatible ROM first, then flash the zip from a custom recovery. The installer asks about the wallpaper with a Volume Up (yes) / Volume Down (no) prompt.</p>
+
+      <h2>useful flags</h2>
+      <ul>
+        <li><code>--build-overlays</code> (alias <code>--theme</code>) compiles the SystemUI RROs; <code>--no-theme</code> keeps them out.</li>
+        <li><code>--no-bootanim</code> skips the bootanimation; <code>--bootanim-only</code> regenerates only it.</li>
+        <li><code>--no-uninstall</code> skips the uninstall package.</li>
+        <li><code>--offline</code> uses the vendored chessmngr.c; <code>--no-fdroid</code> skips F-Droid.</li>
+        <li><code>--app &lt;apk&gt;</code> bundles an extra APK; <code>--overlay &lt;apk&gt;</code> bundles an RRO overlay.</li>
+        <li><code>--clean</code> removes <code>build/</code> and <code>temp/</code>; <code>--list</code> shows the supported devices.</li>
+      </ul>
+
+      <h2>troubleshooting</h2>
+      <ul>
+        <li>A missing tool is reported by <code>./build.sh --doctor</code>; install it and rerun.</li>
+        <li>Offline overlay builds: pass <code>CHESS_ANDROID_JAR=/path/to/android.jar</code>.</li>
+        <li>On Android 7.1 overlays can change clock size/color/padding and status bar icon dimensions; clock position and seconds are runtime settings, not overlay resources.</li>
+        <li>Check the device page before building: some profiles support only one LineageOS branch.</li>
+      </ul>
+    </div>
+    <footer><span>© chessdr0id wiki</span><span>Build notes for chessbu1ld.</span><a href="https://github.com/chessdr0id/chessbu1ld/issues" rel="noopener noreferrer">Report issue ↗</a></footer>
+  </article>
+</main><script src="app.js" defer></script></body></html>

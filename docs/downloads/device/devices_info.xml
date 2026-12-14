@@ -6,6 +6,7 @@
     <year>2016</year><arch>armv7</arch><api>24–25</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/harpia.png</image>
     <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
     <release version="1.0" date="2026-12-13" build="chess1.0-20261213-NIGHTLY-harpia">
       <file name="chessdr0id-1.0-20261213-harpia.zip" type="system package" sha256="7626cf7fbd4d5395d45b261f7bbe3c20b12a664be62c0ab2f11b073edd452c9e" />
       <file name="chessdr0id-1.0-20261213-harpia-uninstall.zip" type="uninstaller" sha256="fe6a04b5c9e732e01b708e63615a9b9db2409436a4d32b80fcb68ba6ae993e0e" />
@@ -17,16 +18,50 @@
     <year>2016</year><arch>armv7</arch><api>24–27</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/athene.png</image>
     <description>Snapdragon 617 · 2/3/4 GB RAM · 5.5-inch 1080p display</description>
+    <maintainer>bangkkuser</maintainer>
     <release version="1.0" date="2026-12-13" build="chess1.0-20261213-NIGHTLY-athene">
       <file name="chessdr0id-1.0-20261213-athene.zip" type="system package" sha256="72ed9e9a549201147dfa8e3520a8542ea1d1df0ad429643e10c3ba314c116263" />
       <file name="chessdr0id-1.0-20261213-athene-uninstall.zip" type="uninstaller" sha256="4ae1759040d37014aebd0d83973bc8b0a9c0be73c3ca2a8754eac3279de14ffc" />
     </release>
   </device>
-  <device id="bangkk">
-    <name>Motorola Moto G84 5G</name>
-    <model>XT2347-1, XT2347-2</model>
-    <year>2023</year><arch>arm64</arch><api>33</api>
-    <image>https://lineageos.github.io/lineage_wiki/images/devices/bangkk.png</image>
-    <description>Snapdragon 695 · 8/12 GB RAM · 6.5-inch 120 Hz pOLED</description>
+  <device id="osprey">
+    <name>Motorola Moto G (2015)</name>
+    <model>XT1540, XT1541, XT1542, XT1543, XT1544, XT1548, XT1550</model>
+    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/osprey.png</image>
+    <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="surnia">
+    <name>Motorola Moto E LTE (2015)</name>
+    <model>XT1514, XT1521, XT1523, XT1524, XT1526, XT1527</model>
+    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <image>https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Moto_E2_LTE.jpg/500px-Moto_E2_LTE.jpg</image>
+    <description>Snapdragon 410 · 1 GB RAM · 4.5-inch 540p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="otus">
+    <name>Motorola Moto E 3G (2015)</name>
+    <model>XT1505, XT1506, XT1511</model>
+    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/otus.png</image>
+    <description>Snapdragon 200 · 1 GB RAM · 4.5-inch 540p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="merlin">
+    <name>Motorola Moto G3 Turbo</name>
+    <model>XT1556, XT1557</model>
+    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/merlin.png</image>
+    <description>Snapdragon 615 · 2 GB RAM · 5-inch 720p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="lux">
+    <name>Motorola Moto X Play</name>
+    <model>XT1562, XT1563</model>
+    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/lux.png</image>
+    <description>Snapdragon 615 · 2 GB RAM · 5.5-inch 1080p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
   </device>
 </devices>
