@@ -1,67 +1,101 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <devices>
   <device id="harpia">
     <name>Motorola Moto G4 Play</name>
     <model>XT1600, XT1601, XT1602, XT1603, XT1604, XT1607</model>
-    <year>2016</year><arch>armv7</arch><api>24–25</api>
+    <year>2016</year>
+    <arch>armv7</arch>
+    <api>24–25</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/harpia.png</image>
     <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
-    <release version="1.0" date="2026-12-13" build="chess1.0-20261213-NIGHTLY-harpia">
-      <file name="chessdr0id-1.0-20261213-harpia.zip" type="system package" sha256="7626cf7fbd4d5395d45b261f7bbe3c20b12a664be62c0ab2f11b073edd452c9e" />
-      <file name="chessdr0id-1.0-20261213-harpia-uninstall.zip" type="uninstaller" sha256="fe6a04b5c9e732e01b708e63615a9b9db2409436a4d32b80fcb68ba6ae993e0e" />
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-harpia">
+      <file name="chessdr0id-1.0-20261214-harpia.zip" type="system package" sha256="e9ffa449630616a1802fcbb71dad1fb2300a7694d3752264aee8df01a2a4dc88" />
+      <file name="chessdr0id-1.0-20261214-harpia-uninstall.zip" type="uninstaller" sha256="2511e0a90ad7cfd978956c1ff3d2414c915c6fc53d5358778ede13042b7e294b" />
     </release>
   </device>
   <device id="athene">
     <name>Motorola Moto G4 / G4 Plus</name>
     <model>XT1622, XT1624, XT1625, XT1626, XT1640, XT1641, XT1642, XT1643, XT1644</model>
-    <year>2016</year><arch>armv7</arch><api>24–27</api>
+    <year>2016</year>
+    <arch>armv7</arch>
+    <api>24–27</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/athene.png</image>
     <description>Snapdragon 617 · 2/3/4 GB RAM · 5.5-inch 1080p display</description>
     <maintainer>bangkkuser</maintainer>
-    <release version="1.0" date="2026-12-13" build="chess1.0-20261213-NIGHTLY-athene">
-      <file name="chessdr0id-1.0-20261213-athene.zip" type="system package" sha256="72ed9e9a549201147dfa8e3520a8542ea1d1df0ad429643e10c3ba314c116263" />
-      <file name="chessdr0id-1.0-20261213-athene-uninstall.zip" type="uninstaller" sha256="4ae1759040d37014aebd0d83973bc8b0a9c0be73c3ca2a8754eac3279de14ffc" />
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-athene">
+      <file name="chessdr0id-1.0-20261214-athene.zip" type="system package" sha256="144c521acd82099a8c71aeb557d212440e01b29d10c1545a7858072f2ca9a27b" />
+      <file name="chessdr0id-1.0-20261214-athene-uninstall.zip" type="uninstaller" sha256="33e6c18153ac55036ad9fce7df416d9cd42a6b314ac26e468a2e5bd237e6de41" />
     </release>
   </device>
   <device id="osprey">
     <name>Motorola Moto G (2015)</name>
     <model>XT1540, XT1541, XT1542, XT1543, XT1544, XT1548, XT1550</model>
-    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <year>2015</year>
+    <arch>armv7</arch>
+    <api>24–25</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/osprey.png</image>
     <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-osprey">
+      <file name="chessdr0id-1.0-20261214-osprey.zip" type="system package" sha256="3d0fb26edd80aa433852ca8d2b81052a81da136d2528e63fa5ea21c43b193727" />
+      <file name="chessdr0id-1.0-20261214-osprey-uninstall.zip" type="uninstaller" sha256="676b9bf11f2d86d068b3efcec052846f97d3b9257a9473ed68bc1d969582d44d" />
+    </release>
   </device>
   <device id="surnia">
     <name>Motorola Moto E LTE (2015)</name>
     <model>XT1514, XT1521, XT1523, XT1524, XT1526, XT1527</model>
-    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <year>2015</year>
+    <arch>armv7</arch>
+    <api>24–25</api>
     <image>https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Moto_E2_LTE.jpg/500px-Moto_E2_LTE.jpg</image>
     <description>Snapdragon 410 · 1 GB RAM · 4.5-inch 540p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-surnia">
+      <file name="chessdr0id-1.0-20261214-surnia.zip" type="system package" sha256="3afd61b7e8ebf2a2cd8270e6000d91b3d3fb2fe667d4f11166ddc770d3a74e4c" />
+      <file name="chessdr0id-1.0-20261214-surnia-uninstall.zip" type="uninstaller" sha256="33ef9132f4ab1148ee4a3f991b49e7064bc0f57ffab89004a3cf874c5abf2e62" />
+    </release>
   </device>
   <device id="otus">
     <name>Motorola Moto E 3G (2015)</name>
     <model>XT1505, XT1506, XT1511</model>
-    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <year>2015</year>
+    <arch>armv7</arch>
+    <api>24–25</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/otus.png</image>
     <description>Snapdragon 200 · 1 GB RAM · 4.5-inch 540p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-otus">
+      <file name="chessdr0id-1.0-20261214-otus.zip" type="system package" sha256="f90418e199bd606447dbde5a207ed8c0d01155cf0522812378ac77d8ba16aff2" />
+      <file name="chessdr0id-1.0-20261214-otus-uninstall.zip" type="uninstaller" sha256="ce97a4058ccd9095e644ebd9f631970cd3069fecbde47a6a9e4aad8948d1461c" />
+    </release>
   </device>
   <device id="merlin">
     <name>Motorola Moto G3 Turbo</name>
     <model>XT1556, XT1557</model>
-    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <year>2015</year>
+    <arch>armv7</arch>
+    <api>24–25</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/merlin.png</image>
     <description>Snapdragon 615 · 2 GB RAM · 5-inch 720p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-merlin">
+      <file name="chessdr0id-1.0-20261214-merlin.zip" type="system package" sha256="8df2b68f67703bcaabc50003ba0472a5b4716b329750044b33a97c6499486a18" />
+      <file name="chessdr0id-1.0-20261214-merlin-uninstall.zip" type="uninstaller" sha256="b4fd4fc4ff0420cf8f944a3157f369d9e20eb3c8e79cf2117283baf0b8f9356b" />
+    </release>
   </device>
   <device id="lux">
     <name>Motorola Moto X Play</name>
     <model>XT1562, XT1563</model>
-    <year>2015</year><arch>armv7</arch><api>24–25</api>
+    <year>2015</year>
+    <arch>armv7</arch>
+    <api>24–25</api>
     <image>https://lineageos.github.io/lineage_wiki/images/devices/lux.png</image>
     <description>Snapdragon 615 · 2 GB RAM · 5.5-inch 1080p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-lux">
+      <file name="chessdr0id-1.0-20261214-lux.zip" type="system package" sha256="a58fd4e5a6553c57eeed9f18c3efba1adb67a4df2eddc4e61a245f7a96f77662" />
+      <file name="chessdr0id-1.0-20261214-lux-uninstall.zip" type="uninstaller" sha256="e25af4a6040c6ef3627a7cff9fb6fd923a54e44325d9c63cd725145f43bf079e" />
+    </release>
   </device>
 </devices>
