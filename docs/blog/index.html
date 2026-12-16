@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="chessdr0id blog — build notes, releases, and device updates.">
+  <title>Blog — chessdr0id wiki</title><link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">c.</span><span>chessdr0id<span class="muted"> wiki</span></span></a><nav><a href="../index.html">devices</a><a href="../downloads/">downloads</a><a href="../build.html">build</a><a class="active" href="./">blog</a><a href="../index.html#about">about</a></nav></header>
+<main class="layout">
+  <aside class="sidebar"><p class="eyebrow">community wiki</p><h2>blog</h2><a class="side-link" href="../index.html">all devices</a><a class="side-link" href="../devices/harpia.html">moto g4 play <code>harpia</code></a><a class="side-link" href="../devices/athene.html">moto g4 / g4 plus <code>athene</code></a><a class="side-link" href="../devices/osprey.html">moto g (2015) <code>osprey</code></a><a class="side-link" href="../devices/surnia.html">moto e lte (2015) <code>surnia</code></a><a class="side-link" href="../devices/otus.html">moto e 3g (2015) <code>otus</code></a><a class="side-link" href="../devices/merlin.html">moto g3 turbo <code>merlin</code></a><a class="side-link" href="../devices/lux.html">moto x play <code>lux</code></a><a class="side-link" href="../build.html">build guide</a><a class="side-link selected" href="./">blog</a><div class="side-note">notes and releases<br>chessdr0id</div></aside>
+  <article class="content">
+    <div class="crumb"><a href="../index.html">wiki</a> <span>/</span> blog</div>
+    <div id="blog-area"><p class="small">Loading posts…</p></div>
+    <footer><span>© chessdr0id wiki</span><span>notes from the build.</span><a href="https://github.com/chessdr0id/chessbu1ld/issues" rel="noopener noreferrer">Report issue ↗</a></footer>
+  </article>
+</main>
+<script src="../app.js" defer></script>
+<script>
+(() => {
+  const base = new URL('./', location.href);
+  const area = document.querySelector('#blog-area');
+  const safe = (value) => String(value).replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const esc = safe;
+
+  function parsePost(file, raw) {
+    const meta = {};
+    let body = raw.replace(/^\uFEFF/, '');
+    const match = body.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?([\s\S]*)$/);
+    if (match) {
+      for (const line of match[1].split(/\r?\n/)) {
+        const idx = line.indexOf(':');
+        if (idx > 0) meta[line.slice(0, idx).trim().toLowerCase()] = line.slice(idx + 1).trim();
+      }
+      body = match[2];
+    }
+    return { file, author: meta.author || '', name: meta.name || file.replace(/\.md$/i, ''), date: meta.date || '', body };
+  }
+
+  function inline(text) {
+    const codes = [];
+    let s = esc(text).replace(/`([^`]+)`/g, (_, code) => {
+      codes.push(code);
+      return `\u0000C${codes.length - 1}\u0000`;
+    });
+    s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) => `<a href="${url.replace(/"/g, '&quot;')}" rel="noopener noreferrer">${label}</a>`);
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    s = s.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
+    s = s.replace(/\u0000C(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
+    return s;
+  }
+
+  function markdown(src) {
+    const blocks = [];
+    let text = src.replace(/\r\n?/g, '\n').replace(/```([\w-]*)\n([\s\S]*?)```/g, (_, lang, code) => {
+      blocks.push(`<pre><code>${esc(code.replace(/\n$/, ''))}</code></pre>`);
+      return `\n\u0000BLOCK${blocks.length - 1}\u0000\n`;
+    });
+    const lines = text.split('\n');
+    const out = [];
+    let para = [];
+    let list = null;
+    const flushPara = () => {
+      if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; }
+    };
+    const closeList = () => {
+      if (list) { out.push(`</${list}>`); list = null; }
+    };
+    for (const line of lines) {
+      const block = line.match(/^\u0000BLOCK(\d+)\u0000$/);
+      if (block) { flushPara(); closeList(); out.push(blocks[Number(block[1])]); continue; }
+      if (!line.trim()) { flushPara(); closeList(); continue; }
+      const heading = line.match(/^(#{1,6})\s+(.*)$/);
+      if (heading) {
+        flushPara(); closeList();
+        const level = Math.min(heading[1].length + 1, 6);
+        out.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+        continue;
+      }
+      if (/^(-{3,}|\*{3,})$/.test(line.trim())) { flushPara(); closeList(); out.push('<hr>'); continue; }
+      const quote = line.match(/^>\s?(.*)$/);
+      if (quote) { flushPara(); closeList(); out.push(`<blockquote><p>${inline(quote[1])}</p></blockquote>`); continue; }
+      const ordered = line.match(/^\s*\d+\.\s+(.*)$/);
+      const unordered = line.match(/^\s*[-*+]\s+(.*)$/);
+      if (ordered || unordered) {
+        flushPara();
+        const tag = ordered ? 'ol' : 'ul';
+        if (list !== tag) { closeList(); out.push(`<${tag}>`); list = tag; }
+        out.push(`<li>${inline((ordered || unordered)[1])}</li>`);
+        continue;
+      }
+      if (list) { closeList(); }
+      para.push(line.trim());
+    }
+    flushPara(); closeList();
+    return out.join('\n');
+  }
+
+  async function listPosts() {
+    const response = await fetch(new URL('posts.json', base));
+    if (!response.ok) throw new Error('Could not load posts.json');
+    const files = await response.json();
+    const posts = await Promise.all(files.map(async (file) => {
+      const res = await fetch(new URL(encodeURIComponent(file), base));
+      if (!res.ok) return null;
+      return parsePost(file, await res.text());
+    }));
+    const valid = posts.filter(Boolean).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    if (!valid.length) { area.innerHTML = '<p class="small">No posts yet.</p>'; return; }
+    area.innerHTML = `<section class="section-head"><div><p class="eyebrow">notes and releases</p><h2>posts</h2></div><span class="count">${String(valid.length).padStart(2, '0')} posts</span></section><div class="blog-list">${valid.map((post) => {
+      const plain = post.body.replace(/```[\s\S]*?```/g, ' ').replace(/[#>*_`\-\[\]()]/g, ' ').replace(/\s+/g, ' ').trim();
+      const excerpt = plain.length > 170 ? `${plain.slice(0, 170).trim()}…` : plain;
+      return `<article class="blog-card"><p class="blog-meta">${safe(post.date)}${post.author ? ` · ${safe(post.author)}` : ''}</p><h3><a href="?p=${encodeURIComponent(post.file)}">${safe(post.name)}</a></h3><p class="blog-excerpt">${safe(excerpt)}</p></article>`;
+    }).join('')}</div>`;
+  }
+
+  async function viewPost(file) {
+    const res = await fetch(new URL(encodeURIComponent(file), base));
+    if (!res.ok) throw new Error('Post not found');
+    const post = parsePost(file, await res.text());
+    document.title = `${post.name} — chessdr0id wiki`;
+    area.innerHTML = `<a class="back" href="./">← all posts</a><article class="blog-post"><p class="eyebrow">blog${post.date ? ` · ${safe(post.date)}` : ''}${post.author ? ` · ${safe(post.author)}` : ''}</p><h1>${safe(post.name)}</h1><div class="prose">${markdown(post.body)}</div></article>`;
+  }
+
+  (async () => {
+    try {
+      const file = new URLSearchParams(location.search).get('p');
+      if (file) await viewPost(file); else await listPosts();
+    } catch (error) {
+      area.innerHTML = `<p class="notice warn">Could not load the blog: ${safe(error.message)}.</p>`;
+    }
+  })();
+})();
+</script>
+</body></html>

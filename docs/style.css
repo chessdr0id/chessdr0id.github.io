@@ -44,3 +44,12 @@
 
 .prose pre{margin:14px 0;padding:14px 16px;background:#10201d;color:#d8e6dc;border-radius:8px;overflow-x:auto;font:11px/1.7 var(--mono)}
 .prose pre code{background:none;color:inherit;padding:0}
+.blog-list{display:grid;gap:14px;margin-top:8px}
+.blog-card{border:1px solid var(--line);background:#fff;border-radius:9px;padding:18px 20px}
+.blog-card h3{font:700 19px var(--display);letter-spacing:-.03em;margin:6px 0 8px}
+.blog-card h3 a{color:inherit;text-decoration:none}
+.blog-card h3 a:hover{text-decoration:underline}
+.blog-meta{font:10px var(--mono);color:#97a09a;text-transform:uppercase;letter-spacing:.06em;margin:0}
+.blog-excerpt{font-size:13px;line-height:1.7;color:#5f6b65;margin:8px 0 0}
+.blog-post h1{font:800 clamp(30px,4vw,44px)/1.05 var(--display);letter-spacing:-.05em;margin:10px 0 14px}
+.blog-post .prose{margin-top:18px}

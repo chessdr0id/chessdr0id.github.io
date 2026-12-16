@@ -13,6 +13,7 @@ Static wiki with hardware and community software references for harpia (moto g4 
 - `devices/merlin.html`: moto g3 turbo specifications and development references.
 - `devices/lux.html`: moto x play specifications and development references.
 - `build.html`: how to build chessdr0id packages with chessbu1ld.
+- `blog/index.html` + `blog/*.md`: markdown posts with `Author`, `Name`, and `Date` front matter.
 - `style.css` e `app.js`: layout responsivo e XML-driven device catalog.
 - `downloads/device/devices.xml` e `devices_info.xml`: device list, metadata, and published file list.
 - `downloads/device/<codename>/*.zip`: download packages.
