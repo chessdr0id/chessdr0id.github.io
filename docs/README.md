@@ -1,6 +1,6 @@
 # chessdr0id wiki
 
-Static wiki with hardware and community software references for harpia (moto g4 play), athene (moto g4 / g4 plus), osprey (moto g 2015), surnia (moto e LTE 2015), otus (moto e 3G 2015), merlin (moto g3 turbo), lux (moto x play), cedric (moto g5), potter (moto g5 plus), montana (moto g5s), sanders (moto g5s plus), and evert (moto g6 plus).
+Static wiki with hardware and community software references for harpia (moto g4 play), athene (moto g4 / g4 plus), osprey (moto g 2015), surnia (moto e LTE 2015), otus (moto e 3G 2015), merlin (moto g3 turbo, experimental 2.0), lux (moto x play), cedric (moto g5), potter (moto g5 plus), montana (moto g5s), and sanders (moto g5s plus).
 
 ## pages
 
@@ -10,13 +10,12 @@ Static wiki with hardware and community software references for harpia (moto g4 
 - `devices/osprey.html`: moto g (2015) specifications and development references.
 - `devices/surnia.html`: moto e LTE (2015) specifications and development references.
 - `devices/otus.html`: moto e 3G (2015) specifications and development references.
-- `devices/merlin.html`: moto g3 turbo specifications and development references.
+- `devices/merlin.html`: moto g3 turbo specifications, experimental 2.0 notes, and development references.
 - `devices/lux.html`: moto x play specifications and development references.
 - `devices/cedric.html`: moto g5 specifications and development references.
 - `devices/potter.html`: moto g5 plus specifications and development references.
 - `devices/montana.html`: moto g5s specifications and development references.
 - `devices/sanders.html`: moto g5s plus specifications and development references.
-- `devices/evert.html`: moto g6 plus specifications and development references.
 - `build.html`: how to build chessdr0id packages with chessbu1ld.
 - `blog/index.html` + `blog/*.md` + `blog/posts.txt`: markdown posts with `Author`, `Name`, and `Date` front matter, listed one filename per line.
 - `style.css` e `app.js`: layout responsivo e XML-driven device catalog.
