@@ -5,7 +5,7 @@
   const infoUrl = new URL('downloads/device/devices_info.xml', root);
   const text = (node, tag) => node.querySelector(tag)?.textContent?.trim() || '';
   const xml = async (url) => {
-    const response = await fetch(url);
+    const response = await fetch(url, {cache: 'no-store'});
     if (!response.ok) throw new Error(`Failed to load ${url.pathname}`);
     return new DOMParser().parseFromString(await response.text(), 'application/xml');
   };
