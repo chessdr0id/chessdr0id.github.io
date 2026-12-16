@@ -97,11 +97,11 @@
   }
 
   async function listPosts() {
-    const response = await fetch(new URL('posts.txt', base));
+    const response = await fetch(new URL('posts.txt', base), {cache: 'no-store'});
     if (!response.ok) throw new Error('Could not load posts.txt');
     const files = (await response.text()).split(/\r?\n/).map((line) => line.trim()).filter((line) => line && !line.startsWith('#'));
     const posts = await Promise.all(files.map(async (file) => {
-      const res = await fetch(new URL(encodeURIComponent(file), base));
+      const res = await fetch(new URL(encodeURIComponent(file), base), {cache: 'no-store'});
       if (!res.ok) return null;
       return parsePost(file, await res.text());
     }));
@@ -116,7 +116,7 @@
   }
 
   async function viewPost(file) {
-    const res = await fetch(new URL(encodeURIComponent(file), base));
+    const res = await fetch(new URL(encodeURIComponent(file), base), {cache: 'no-store'});
     if (!res.ok) throw new Error('Post not found');
     const post = parsePost(file, await res.text());
     document.title = `${post.name} — chessdr0id wiki`;
