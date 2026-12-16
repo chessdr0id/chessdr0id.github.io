@@ -37,6 +37,7 @@ jobs:
           destination: ./_site
       - name: Copy raw blog markdown
         run: |
+          sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/blog
           cp docs/blog/*.md _site/blog/
           python3 - <<'MDLIST'
