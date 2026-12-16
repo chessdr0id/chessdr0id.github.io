@@ -55,3 +55,81 @@
 .blog-post .prose{margin-top:18px}
 .blog-byline{font:11px var(--mono);color:#7c8881;margin:0 0 6px}
 .blog-byline strong{color:#304d3e}
+
+/* dark mode: full black surfaces */
+:root[data-theme="dark"]{color-scheme:dark;--bg:#000;--surface:#0a0a0a;--surface-soft:#141414;--ink:#ececec;--muted:#9a9a9a;--line:#242424;--deep:#050505}
+:root[data-theme="dark"] html,:root[data-theme="dark"] body{background:#000;color:#ececec}
+:root[data-theme="dark"] .topbar{background:#000;border-color:#242424}
+:root[data-theme="dark"] .brand{color:#fff}
+:root[data-theme="dark"] .brand-mark{background:#111;color:#a8f06b}
+:root[data-theme="dark"] .muted{color:#8a8a8a}
+:root[data-theme="dark"] .topbar nav a{color:#9a9a9a}
+:root[data-theme="dark"] .topbar nav a.active{color:#fff}
+:root[data-theme="dark"] .sidebar{border-color:#242424}
+:root[data-theme="dark"] .eyebrow{color:#8f9a93}
+:root[data-theme="dark"] .side-link{color:#9a9a9a}
+:root[data-theme="dark"] .side-link code{color:#7d7d7d}
+:root[data-theme="dark"] .side-link.selected{background:#1a1a1a;color:#fff}
+:root[data-theme="dark"] .side-note{color:#777}
+:root[data-theme="dark"] .crumb{color:#888}
+:root[data-theme="dark"] .crumb span{color:#555}
+:root[data-theme="dark"] .crumb a{color:#9a9a9a}
+:root[data-theme="dark"] .hero,:root[data-theme="dark"] .device-hero{background:#050505}
+:root[data-theme="dark"] .device-card,:root[data-theme="dark"] .spec-box,:root[data-theme="dark"] .download-panel,:root[data-theme="dark"] .download-device,:root[data-theme="dark"] .blog-card{background:#0a0a0a;border-color:#242424;color:#ececec}
+:root[data-theme="dark"] .device-card:hover{border-color:#4a5a4f}
+:root[data-theme="dark"] .harpia-visual{background:#141414}
+:root[data-theme="dark"] .harpia-visual img{mix-blend-mode:normal}
+:root[data-theme="dark"] .tag{background:#111;color:#bbb;border-color:#2a2a2a}
+:root[data-theme="dark"] .tag.current{background:#1c2a18;border-color:#2f4226;color:#b7e98e}
+:root[data-theme="dark"] .card-title p,:root[data-theme="dark"] .codename,:root[data-theme="dark"] .arrow{color:#8a8a8a}
+:root[data-theme="dark"] .card-specs span{background:#141414;color:#b5b5b5}
+:root[data-theme="dark"] code{background:#1c1c1c;color:#cfe8cf}
+:root[data-theme="dark"] .about{border-color:#242424}
+:root[data-theme="dark"] .about>div:last-child p{color:#b5b5b5}
+:root[data-theme="dark"] .about .small,:root[data-theme="dark"] footer{color:#8a8a8a}
+:root[data-theme="dark"] .prose p,:root[data-theme="dark"] .prose li{color:#b5b5b5}
+:root[data-theme="dark"] .prose h2,:root[data-theme="dark"] .prose h3,:root[data-theme="dark"] .prose h4{color:#eee}
+:root[data-theme="dark"] .prose a,:root[data-theme="dark"] .source-list a,:root[data-theme="dark"] .release li a{color:#a8f06b}
+:root[data-theme="dark"] .back{color:#9a9a9a}
+:root[data-theme="dark"] .notice{background:#101a12;color:#c6d4c6}
+:root[data-theme="dark"] .notice.warn{background:#241b0c;color:#ecd3a8}
+:root[data-theme="dark"] .spec-box dt{color:#888}
+:root[data-theme="dark"] .spec-box div{border-color:#1f1f1f}
+:root[data-theme="dark"] .spec-box dd{color:#ccc}
+:root[data-theme="dark"] .download-panel .small,:root[data-theme="dark"] .download-device-head p:last-child,:root[data-theme="dark"] .download-footnote{color:#8a8a8a}
+:root[data-theme="dark"] .release{border-color:#1f1f1f}
+:root[data-theme="dark"] .release>p span,:root[data-theme="dark"] .release li small{color:#8a8a8a}
+:root[data-theme="dark"] .release li{border-color:#1c1c1c}
+:root[data-theme="dark"] .release li small code{color:#999}
+:root[data-theme="dark"] .download-button{background:#111;color:#a8f06b;border:1px solid #2a3a2a}
+:root[data-theme="dark"] .download-device-head img{background:#141414}
+:root[data-theme="dark"] .download-files li{border-color:#1c1c1c}
+:root[data-theme="dark"] .file-info strong{color:#ddd}
+:root[data-theme="dark"] .theme-toggle{background:#0a0a0a;color:#ddd;border-color:#2a2a2a}
+:root[data-theme="dark"] .blog-meta,:root[data-theme="dark"] .blog-excerpt,:root[data-theme="dark"] .blog-byline{color:#9a9a9a}
+:root[data-theme="dark"] .blog-byline strong{color:#ddd}
+:root[data-theme="dark"] .blog-card h3 a{color:#eee}
+:root[data-theme="dark"] .legacy-chip{color:#cfe8cf;border-color:#3a4a3f}
+:root[data-theme="dark"] pre{background:#0a0a0a;color:#ddd}
+
+/* keep the layout inside the viewport */
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%;height:auto}
+.topbar{height:auto;min-height:68px;flex-wrap:wrap;gap:8px 18px;padding-top:10px;padding-bottom:10px}
+.topbar .brand{flex-shrink:0}
+.topbar nav{flex-wrap:wrap;justify-content:flex-end;gap:8px 22px;min-width:0}
+.layout,.content,.detail-grid,.device-grid,.download-files li,.release li,.prose{min-width:0}
+.download-device-head>div{min-width:0}
+.prose pre{max-width:100%}
+@media(max-width:820px){.topbar{padding-left:20px;padding-right:20px}.topbar nav{gap:6px 14px}}
+@media(max-width:620px){
+  .topbar{padding:10px 16px;gap:8px}
+  .topbar nav{gap:6px 9px}
+  .topbar nav a{font-size:10px}
+  .theme-toggle{font-size:8px;padding:5px 6px}
+  .brand{font-size:14px}
+  .brand-mark{width:26px;height:26px;font-size:14px}
+  .hero h1{font-size:38px}
+  .download-panel,.blog-card{padding:16px}
+  .prose pre{font-size:10px}
+}
