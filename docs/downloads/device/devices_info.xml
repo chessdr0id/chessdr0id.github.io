@@ -98,4 +98,54 @@
       <file name="chessdr0id-1.0-20261214-lux-uninstall.zip" type="uninstaller" sha256="e25af4a6040c6ef3627a7cff9fb6fd923a54e44325d9c63cd725145f43bf079e" />
     </release>
   </device>
+  <device id="cedric">
+    <name>Motorola Moto G5</name>
+    <model>XT1670, XT1671, XT1672, XT1675, XT1676, XT1677</model>
+    <year>2017</year>
+    <arch>arm64</arch>
+    <api>26–27</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/cedric.png</image>
+    <description>Snapdragon 430 · 2/3 GB RAM · 5.0-inch 1080p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="potter">
+    <name>Motorola Moto G5 Plus</name>
+    <model>XT1680, XT1681, XT1682, XT1683, XT1684, XT1685, XT1686, XT1687</model>
+    <year>2017</year>
+    <arch>arm64</arch>
+    <api>26–27</api>
+    <image>https://upload.wikimedia.org/wikipedia/commons/4/42/Moto_G5_Plus.png</image>
+    <description>Snapdragon 625 · 2/3/4 GB RAM · 5.2-inch 1080p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="montana">
+    <name>Motorola Moto G5S</name>
+    <model>XT1790, XT1791, XT1792, XT1793, XT1794, XT1795, XT1797, XT1799-2</model>
+    <year>2017</year>
+    <arch>arm64</arch>
+    <api>26–27</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/montana.png</image>
+    <description>Snapdragon 430 · 2/3/4 GB RAM · 5.2-inch 1080p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="sanders">
+    <name>Motorola Moto G5S Plus</name>
+    <model>XT1802, XT1803, XT1804, XT1805, XT1806</model>
+    <year>2017</year>
+    <arch>arm64</arch>
+    <api>26–27</api>
+    <image>https://fdn2.gsmarena.com/vv/pics/motorola/motorola-moto-g5s-plus-1.jpg</image>
+    <description>Snapdragon 625 · 3/4 GB RAM · 5.5-inch 1080p IPS LCD</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
+  <device id="evert">
+    <name>Motorola Moto G6 Plus</name>
+    <model>XT1926-2, XT1926-3, XT1926-5, XT1926-6, XT1926-7, XT1926-8, XT1926-9</model>
+    <year>2018</year>
+    <arch>arm64</arch>
+    <api>26–27</api>
+    <image>https://lineageos.github.io/lineage_wiki/images/devices/evert.png</image>
+    <description>Snapdragon 630 · 4/6 GB RAM · 5.9-inch 1080p+ IPS LCD · A/B</description>
+    <maintainer>bangkkuser</maintainer>
+  </device>
 </devices>

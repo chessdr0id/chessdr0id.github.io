@@ -8,16 +8,17 @@
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">c.</span><span>chessdr0id<span class="muted"> wiki</span></span></a><nav><a href="index.html">devices</a><a href="downloads/">downloads</a><a class="active" href="build.html">build</a><a href="blog/">blog</a><a href="index.html#about">about</a></nav></header>
 <main class="layout">
-  <aside class="sidebar"><p class="eyebrow">community wiki</p><h2>build</h2><a class="side-link" href="index.html">all devices</a><a class="side-link" href="devices/harpia.html">moto g4 play <code>harpia</code></a><a class="side-link" href="devices/athene.html">moto g4 / g4 plus <code>athene</code></a><a class="side-link" href="devices/osprey.html">moto g (2015) <code>osprey</code></a><a class="side-link" href="devices/surnia.html">moto e lte (2015) <code>surnia</code></a><a class="side-link" href="devices/otus.html">moto e 3g (2015) <code>otus</code></a><a class="side-link" href="devices/merlin.html">moto g3 turbo <code>merlin</code></a><a class="side-link" href="devices/lux.html">moto x play <code>lux</code></a><a class="side-link selected" href="build.html">build guide</a><div class="side-note">from source to zip<br>chessbu1ld</div></aside>
+  <aside class="sidebar"><p class="eyebrow">community wiki</p><h2>build</h2><a class="side-link" href="index.html">all devices</a><a class="side-link" href="devices/harpia.html">moto g4 play <code>harpia</code></a><a class="side-link" href="devices/athene.html">moto g4 / g4 plus <code>athene</code></a><a class="side-link" href="devices/osprey.html">moto g (2015) <code>osprey</code></a><a class="side-link" href="devices/surnia.html">moto e lte (2015) <code>surnia</code></a><a class="side-link" href="devices/otus.html">moto e 3g (2015) <code>otus</code></a><a class="side-link" href="devices/merlin.html">moto g3 turbo <code>merlin</code></a><a class="side-link" href="devices/lux.html">moto x play <code>lux</code></a><a class="side-link" href="devices/cedric.html">moto g5 <code>cedric</code></a><a class="side-link" href="devices/potter.html">moto g5 plus <code>potter</code></a><a class="side-link" href="devices/montana.html">moto g5s <code>montana</code></a><a class="side-link" href="devices/sanders.html">moto g5s plus <code>sanders</code></a><a class="side-link" href="devices/evert.html">moto g6 plus <code>evert</code></a><a class="side-link selected" href="build.html">build guide</a><div class="side-note">from source to zip<br>chessbu1ld</div></aside>
   <article class="content"><div class="crumb"><a href="index.html">wiki</a> <span>/</span> build</div>
     <section class="section-head"><div><p class="eyebrow">from source to zip</p><h2>build guide</h2></div></section>
     <div class="prose">
       <h2>before you start</h2>
-      <p>chessbu1ld builds on x86_64 Linux or ARM64 Termux. The host needs Java 21 (<code>keytool</code>), <code>aapt2</code>, <code>apksigner</code>, ImageMagick, and the usual archive tools. Run the dependency check before the first build:</p>
+      <p>chessbu1ld builds on x86_64 Linux or ARM64 Termux. The host needs Java 21 (<code>javac</code>, <code>keytool</code>), <code>d8</code>, <code>aapt2</code>, <code>apksigner</code>, ImageMagick, and the usual archive tools. Clone the builder and the ChessManager app side by side, then run the dependency check before the first build:</p>
       <pre><code>git clone https://github.com/chessdr0id/chessbu1ld
+git clone https://github.com/chessdr0id/android_packages_apps_ChessManager
 cd chessbu1ld
 ./build.sh --doctor</code></pre>
-      <p>On x86_64 the Android NDK is downloaded to <code>temp/</code> on the first build. On Termux the build uses clang with ndk-multilib and the vendored chessutils sources.</p>
+      <p>The build uses the Java app/overlay toolchain only; no Android NDK or C compiler is required. The app and overlays are compiled on the host and bundled into the recovery package.</p>
 
       <h2>build a device</h2>
       <p>Each profile lives in <code>&lt;codename&gt;/chess.sh</code>. Build one device or all of them:</p>
@@ -28,8 +29,19 @@ cd chessbu1ld
 ./build.sh otus
 ./build.sh merlin
 ./build.sh lux
+./build.sh cedric
+./build.sh potter
+./build.sh montana
+./build.sh sanders
+./build.sh evert
 ./build.sh all</code></pre>
-      <p>The 1.0 profiles target Android API 24–25, so use a compatible ROM (LineageOS 14.1). Version 2.0 requires API 26–27 and is outside the current profile range.</p>
+      <p>The 2.0 (Gambit) profiles target Android API 26–27 (Android 8.0–8.1), so use LineageOS 15.1 or another compatible Android 8.x ROM; official and unofficial builds are accepted. 1.0 (Opening Move, API 24–25) is deprecated.</p>
+
+      <h2>ChessManager app</h2>
+      <p>Every build compiles the Java <code>ChessManager</code> app and bundles it as <code>/system/app/ChessManager/ChessManager.apk</code>. The app is signed with its own keystore; the build asks for it before compiling:</p>
+      <pre><code>Insert keystore for signing ChessManager.apk: (temp/keystore/chessmanager.jks)
+Keystore password:</code></pre>
+      <p>Press Enter to use or generate <code>temp/keystore/chessmanager.jks</code>, or type the path to an existing <code>.jks</code>. The key alias is read from the keystore automatically. For non-interactive builds, pass <code>--app-keystore &lt;file.jks&gt;</code> and set <code>CHESS_APP_KEYSTORE_PASS</code> (add <code>--app-key-alias &lt;alias&gt;</code> if needed). The signed APK is also copied to <code>build/ChessManager.apk</code>.</p>
 
       <h2>theme overlays (optional)</h2>
       <p>Add <code>--build-overlays</code> to compile the SystemUI clock/status bar RROs on the host and bundle them into <code>/system/overlay</code>:</p>
@@ -47,8 +59,9 @@ cd chessbu1ld
         <li><code>--build-overlays</code> (alias <code>--theme</code>) compiles the SystemUI RROs; <code>--no-theme</code> keeps them out.</li>
         <li><code>--no-bootanim</code> skips the bootanimation; <code>--bootanim-only</code> regenerates only it.</li>
         <li><code>--no-uninstall</code> skips the uninstall package.</li>
-        <li><code>--offline</code> uses the vendored chessmngr.c; <code>--no-fdroid</code> skips F-Droid.</li>
+        <li><code>--offline</code> does not download missing dependencies; <code>--no-fdroid</code> skips F-Droid.</li>
         <li><code>--app &lt;apk&gt;</code> bundles an extra APK; <code>--overlay &lt;apk&gt;</code> bundles an RRO overlay.</li>
+        <li><code>--no-app</code> skips ChessManager; <code>--app-src &lt;dir&gt;</code> points to another app checkout; <code>--app-keystore &lt;jks&gt;</code> and <code>--app-key-alias &lt;alias&gt;</code> select the signing key.</li>
         <li><code>--clean</code> removes <code>build/</code> and <code>temp/</code>; <code>--list</code> shows the supported devices.</li>
       </ul>
 
@@ -56,7 +69,7 @@ cd chessbu1ld
       <ul>
         <li>A missing tool is reported by <code>./build.sh --doctor</code>; install it and rerun.</li>
         <li>Offline overlay builds: pass <code>CHESS_ANDROID_JAR=/path/to/android.jar</code>.</li>
-        <li>On Android 7.1 overlays can change clock size/color/padding and status bar icon dimensions; clock position and seconds are runtime settings, not overlay resources.</li>
+        <li>On Android 8.0/8.1 overlays can change clock size/color/padding and status bar icon dimensions; clock position and seconds are runtime settings, not overlay resources.</li>
         <li>Check the device page before building: some profiles support only one LineageOS branch.</li>
       </ul>
     </div>
