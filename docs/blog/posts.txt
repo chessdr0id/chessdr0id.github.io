@@ -1,2 +1,3 @@
 2026-12-14-seven-devices.md
 2026-12-15-chessdr0id-2.0-gambit.md
+2026-12-16-chessdr0id-2.0-released.md
