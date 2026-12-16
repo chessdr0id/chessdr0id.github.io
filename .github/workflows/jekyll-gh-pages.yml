@@ -40,12 +40,7 @@ jobs:
           sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/blog
           cp docs/blog/*.md _site/blog/
-          python3 - <<'MDLIST'
-          import json
-          from pathlib import Path
-          files = sorted(p.name for p in Path('docs/blog').glob('*.md'))
-          Path('_site/blog/posts.json').write_text(json.dumps(files, indent=2) + '\n')
-          MDLIST
+          ls docs/blog/*.md | xargs -n1 basename | sort > _site/blog/posts.txt
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 

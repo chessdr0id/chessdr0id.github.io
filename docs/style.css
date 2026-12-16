@@ -53,3 +53,5 @@
 .blog-excerpt{font-size:13px;line-height:1.7;color:#5f6b65;margin:8px 0 0}
 .blog-post h1{font:800 clamp(30px,4vw,44px)/1.05 var(--display);letter-spacing:-.05em;margin:10px 0 14px}
 .blog-post .prose{margin-top:18px}
+.blog-byline{font:11px var(--mono);color:#7c8881;margin:0 0 6px}
+.blog-byline strong{color:#304d3e}
