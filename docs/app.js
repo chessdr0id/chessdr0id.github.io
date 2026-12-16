@@ -62,7 +62,8 @@
       grid.innerHTML = entries.map(({id, item}) => {
         const name = text(item, 'name');
         const model = text(item, 'model');
-        const image = text(item, 'image');
+        const imageValue = text(item, 'image');
+        const image = imageValue ? new URL(imageValue, root).href : '';
         const description = text(item, 'description');
         const maintainer = text(item, 'maintainer');
         const releases = item.querySelectorAll('release').length;
@@ -119,7 +120,8 @@
         if (!item) return '';
         const files = [...item.querySelectorAll('release file')];
         const name = safe(text(item, 'name'));
-        const image = safe(text(item, 'image'));
+        const imageValue = text(item, 'image');
+        const image = safe(imageValue ? new URL(imageValue, root).href : '');
         const model = safe(text(item, 'model'));
         const maintainer = safe(text(item, 'maintainer'));
         const links = files.map((file) => {
