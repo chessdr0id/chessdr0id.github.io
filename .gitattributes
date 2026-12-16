@@ -1,0 +1,14 @@
+docs/*.xml linguist-language=XML
+docs/**/*.xml linguist-language=XML
+
+docs/*.md linguist-language=Markdown
+docs/**/*.md linguist-language=Markdown
+
+docs/*.js linguist-language=JavaScript
+docs/**/*.js linguist-language=JavaScript
+
+docs/*.html linguist-language=HTML
+docs/**/*.html linguist-language=HTML
+
+docs/*.css linguist-language=CSS
+docs/**/*.css linguist-language=CSS
