@@ -9,6 +9,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/harpia.png</image>
     <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-harpia">
+      <file name="chessdr0id-2.0-20261216-harpia.zip" type="system package" sha256="0c7ab1e260405b5a5e207809667dd23ab1e9c4360ea957c613c749a0fc08a620" />
+      <file name="chessdr0id-2.0-20261216-harpia-uninstall.zip" type="uninstaller" sha256="39a69e570c5ef64620eefa1877a12aa45efc5624e1b2b9facdc32505ce1da042" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-harpia">
       <file name="chessdr0id-1.0-20261214-harpia.zip" type="system package" sha256="e9ffa449630616a1802fcbb71dad1fb2300a7694d3752264aee8df01a2a4dc88" />
       <file name="chessdr0id-1.0-20261214-harpia-uninstall.zip" type="uninstaller" sha256="2511e0a90ad7cfd978956c1ff3d2414c915c6fc53d5358778ede13042b7e294b" />
@@ -23,6 +27,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/athene.png</image>
     <description>Snapdragon 617 · 2/3/4 GB RAM · 5.5-inch 1080p display</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-athene">
+      <file name="chessdr0id-2.0-20261216-athene.zip" type="system package" sha256="c44f2e7ad872e55e8e976d24e5f8dee5105de85e4b1858a82f1870c18d22a212" />
+      <file name="chessdr0id-2.0-20261216-athene-uninstall.zip" type="uninstaller" sha256="2873e1d380734d31dc81a4f57a1ac663a6f707432ecf3ba5ddf9cd003ac64410" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-athene">
       <file name="chessdr0id-1.0-20261214-athene.zip" type="system package" sha256="144c521acd82099a8c71aeb557d212440e01b29d10c1545a7858072f2ca9a27b" />
       <file name="chessdr0id-1.0-20261214-athene-uninstall.zip" type="uninstaller" sha256="33e6c18153ac55036ad9fce7df416d9cd42a6b314ac26e468a2e5bd237e6de41" />
@@ -37,6 +45,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/osprey.png</image>
     <description>Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-osprey">
+      <file name="chessdr0id-2.0-20261216-osprey.zip" type="system package" sha256="aaa0c0973c6383fd0fee60368155b5d7aa299d9ce553ec9430220b69bcae2a7b" />
+      <file name="chessdr0id-2.0-20261216-osprey-uninstall.zip" type="uninstaller" sha256="606beee4f98f15eca23097043246796c467c467340e7470b3b737187fa3c0773" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-osprey">
       <file name="chessdr0id-1.0-20261214-osprey.zip" type="system package" sha256="3d0fb26edd80aa433852ca8d2b81052a81da136d2528e63fa5ea21c43b193727" />
       <file name="chessdr0id-1.0-20261214-osprey-uninstall.zip" type="uninstaller" sha256="676b9bf11f2d86d068b3efcec052846f97d3b9257a9473ed68bc1d969582d44d" />
@@ -51,6 +63,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/otus.png?v=2</image>
     <description>Snapdragon 410 · 1 GB RAM · 4.5-inch 540p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-surnia">
+      <file name="chessdr0id-2.0-20261216-surnia.zip" type="system package" sha256="4903cdbb8626f92dd40e9afd2569ecfecac95c71c297e26a50e0d435fe4bc18b" />
+      <file name="chessdr0id-2.0-20261216-surnia-uninstall.zip" type="uninstaller" sha256="bc80e8397623930ac8467f8ceae95a0fe83777283e46a191bafb0a1a03f9d907" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-surnia">
       <file name="chessdr0id-1.0-20261214-surnia.zip" type="system package" sha256="3afd61b7e8ebf2a2cd8270e6000d91b3d3fb2fe667d4f11166ddc770d3a74e4c" />
       <file name="chessdr0id-1.0-20261214-surnia-uninstall.zip" type="uninstaller" sha256="33ef9132f4ab1148ee4a3f991b49e7064bc0f57ffab89004a3cf874c5abf2e62" />
@@ -65,6 +81,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/otus.png</image>
     <description>Snapdragon 200 · 1 GB RAM · 4.5-inch 540p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-otus">
+      <file name="chessdr0id-2.0-20261216-otus.zip" type="system package" sha256="6d0b6b03db416ac9d51a82094442c0064be024b9c6f310313cbba6d149ad85bc" />
+      <file name="chessdr0id-2.0-20261216-otus-uninstall.zip" type="uninstaller" sha256="62049a6dbff1759485965365d9a476aaa3c2b5cf144ba71673a1e2a1dd8103a1" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-otus">
       <file name="chessdr0id-1.0-20261214-otus.zip" type="system package" sha256="f90418e199bd606447dbde5a207ed8c0d01155cf0522812378ac77d8ba16aff2" />
       <file name="chessdr0id-1.0-20261214-otus-uninstall.zip" type="uninstaller" sha256="ce97a4058ccd9095e644ebd9f631970cd3069fecbde47a6a9e4aad8948d1461c" />
@@ -79,6 +99,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/merlin.png</image>
     <description>Snapdragon 615 · 2 GB RAM · 5-inch 720p IPS LCD · experimental 2.0</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-merlin">
+      <file name="chessdr0id-2.0-20261216-merlin.zip" type="system package" sha256="bcf6f2423fcf1a8202178296e88608c498657a4402ab7e2b08850bd3faacefb3" />
+      <file name="chessdr0id-2.0-20261216-merlin-uninstall.zip" type="uninstaller" sha256="0aeb3fb819feff8ab7c15f70ad39c58b280156e3b6bb8dffd23568b0f9320011" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-merlin">
       <file name="chessdr0id-1.0-20261214-merlin.zip" type="system package" sha256="8df2b68f67703bcaabc50003ba0472a5b4716b329750044b33a97c6499486a18" />
       <file name="chessdr0id-1.0-20261214-merlin-uninstall.zip" type="uninstaller" sha256="b4fd4fc4ff0420cf8f944a3157f369d9e20eb3c8e79cf2117283baf0b8f9356b" />
@@ -93,6 +117,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/lux.png</image>
     <description>Snapdragon 615 · 2 GB RAM · 5.5-inch 1080p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-lux">
+      <file name="chessdr0id-2.0-20261216-lux.zip" type="system package" sha256="58a2da3f16d0abd39b0c8cb274df5147428e03018b8461847dcd3d985d20b06c" />
+      <file name="chessdr0id-2.0-20261216-lux-uninstall.zip" type="uninstaller" sha256="c210b9532899922039957aa8b2f89a3fe4b3ced5aefd8d02befea1a11d864cdb" />
+    </release>
     <release version="1.0" date="2026-12-14" build="chessdr0id-1.0-20261214-lux">
       <file name="chessdr0id-1.0-20261214-lux.zip" type="system package" sha256="a58fd4e5a6553c57eeed9f18c3efba1adb67a4df2eddc4e61a245f7a96f77662" />
       <file name="chessdr0id-1.0-20261214-lux-uninstall.zip" type="uninstaller" sha256="e25af4a6040c6ef3627a7cff9fb6fd923a54e44325d9c63cd725145f43bf079e" />
@@ -107,6 +135,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/cedric.png</image>
     <description>Snapdragon 430 · 2/3 GB RAM · 5.0-inch 1080p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-cedric">
+      <file name="chessdr0id-2.0-20261216-cedric.zip" type="system package" sha256="e5283a476c225b3090801f2a83ef6fa7139cc09fa85c646b4d1b20f0dda876ff" />
+      <file name="chessdr0id-2.0-20261216-cedric-uninstall.zip" type="uninstaller" sha256="d07d33599b17d8d71340bd0e0ef469d8c41b9fb2bb0c384ec67807d238d23da1" />
+    </release>
   </device>
   <device id="potter">
     <name>Motorola Moto G5 Plus</name>
@@ -117,6 +149,10 @@
     <image>https://upload.wikimedia.org/wikipedia/commons/4/42/Moto_G5_Plus.png</image>
     <description>Snapdragon 625 · 2/3/4 GB RAM · 5.2-inch 1080p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-potter">
+      <file name="chessdr0id-2.0-20261216-potter.zip" type="system package" sha256="d5d034987407a2fba6e7809fcf3dae5a9e523b992558efb521eacb139c323947" />
+      <file name="chessdr0id-2.0-20261216-potter-uninstall.zip" type="uninstaller" sha256="c53a85c339fed55b577d71537ea2fedb457e69a2e5ca9b9443c77ba6518b50e5" />
+    </release>
   </device>
   <device id="montana">
     <name>Motorola Moto G5S</name>
@@ -127,6 +163,10 @@
     <image>https://lineageos.github.io/lineage_wiki/images/devices/montana.png</image>
     <description>Snapdragon 430 · 2/3/4 GB RAM · 5.2-inch 1080p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-montana">
+      <file name="chessdr0id-2.0-20261216-montana.zip" type="system package" sha256="b40ad7798fb69c609b46451f96f0f277ce8c39a5aaf7a83c0ccc0dd47a610b91" />
+      <file name="chessdr0id-2.0-20261216-montana-uninstall.zip" type="uninstaller" sha256="495be018f24c3a777f264ecdde4733c036b4c593f201fb13fe0bb532f69e5125" />
+    </release>
   </device>
   <device id="sanders">
     <name>Motorola Moto G5S Plus</name>
@@ -137,5 +177,9 @@
     <image>https://fdn2.gsmarena.com/vv/pics/motorola/motorola-moto-g5s-plus-1.jpg</image>
     <description>Snapdragon 625 · 3/4 GB RAM · 5.5-inch 1080p IPS LCD</description>
     <maintainer>bangkkuser</maintainer>
+    <release version="2.0" date="2026-12-16" build="chessdr0id-2.0-20261216-sanders">
+      <file name="chessdr0id-2.0-20261216-sanders.zip" type="system package" sha256="140966eb5d189be3c9f10af7dc30ba3ff580143e62a4e7fa206d41c866716ccb" />
+      <file name="chessdr0id-2.0-20261216-sanders-uninstall.zip" type="uninstaller" sha256="329f34b3ba45561cc08e4003a14752c48bf7f6f8ff7dd4da87ea8fcb10a532a5" />
+    </release>
   </device>
 </devices>
