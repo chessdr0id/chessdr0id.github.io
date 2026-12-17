@@ -35,6 +35,8 @@ jobs:
         with:
           source: ./docs
           destination: ./_site
+      - name: Assemble split downloads
+        run: bash scripts/assemble-downloads.sh
       - name: Copy raw blog markdown
         run: |
           sudo chown -R "$(id -u):$(id -g)" _site
