@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="chessburn manual: GUI and TUI controls, device detection, automatic downloads, ADB sideload, fastboot reboots, guides, themes, and package builds.">
+  <title>chessburn manual — chessdr0id wiki</title>
+  <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">c.</span><span>chessdr0id<span class="muted"> wiki</span></span></a><nav><a href="index.html">devices</a><a href="downloads/">downloads</a><a href="build.html">build</a><a href="install.html">install</a><a class="active" href="manual.html">manual</a><a href="blog/">blog</a><a href="index.html#about">about</a></nav></header>
+  <main class="layout">
+    <aside class="sidebar"><p class="eyebrow">community wiki</p><h2>manual</h2><a class="side-link" href="index.html">all devices</a><a class="side-link" href="downloads/">downloads</a><a class="side-link" href="build.html">build guide</a><a class="side-link" href="install.html">install with chessburn</a><a class="side-link selected" href="manual.html">chessburn manual</a><div class="side-note">desktop GUI + terminal TUI<br>explicit confirmation first</div></aside>
+    <article class="content">
+      <div class="crumb"><a href="index.html">wiki</a> <span>/</span> manual</div>
+      <section class="section-head"><div><p class="eyebrow">desktop + terminal client</p><h2>chessburn manual</h2></div></section>
+      <div class="prose">
+        <p>chessburn is a small installer for chessdr0id packages. It has a Tkinter desktop GUI and a curses terminal client (<code>chessburn-tui</code>). Both detect ADB and fastboot devices, select or download a ZIP package, verify available metadata, and run <code>adb sideload</code> only when you explicitly start the install. Fastboot reboot actions also ask for confirmation. For a step-by-step installation walkthrough, see the <a href="install.html">install guide</a>.</p>
+
+        <h2>requirements</h2>
+        <ul>
+          <li>Python 3.10+ and Android SDK Platform-Tools with <code>adb</code> on <code>PATH</code>. <code>fastboot</code> is optional and enables fastboot detection and reboot actions.</li>
+          <li>The GUI needs Tkinter. The TUI and its logic need no X11 or Wayland server.</li>
+          <li>There are no external Python dependencies.</li>
+        </ul>
+
+        <h2>get chessburn</h2>
+        <p>Use the source repository at <a href="https://github.com/chessdr0id/chessburn" rel="noopener noreferrer">github.com/chessdr0id/chessburn</a>:</p>
+        <pre><code>git clone https://github.com/chessdr0id/chessburn
+cd chessburn
+python3 main.py          # GUI
+python3 tui/main.py      # TUI</code></pre>
+        <p>To use a different catalog, pass <code>--api-url &lt;url&gt;</code> or set <code>CHESSBURN_API_URL</code>. The default catalog is <code>https://chessdr0id.github.io/api/v1/devices.json</code>.</p>
+        <p>Separate package scripts build installable host packages into <code>dist/</code>:</p>
+        <pre><code>./pkg.sh --arch arm64 all
+./tui/pkg.sh --arch arm64 all</code></pre>
+        <p>Supported formats are <code>pacman</code> (<code>.pkg.tar.zst</code>), <code>apt</code> (<code>.deb</code>), <code>dnf</code> (<code>.rpm</code>), <code>alpine</code> (<code>.apk</code>), and <code>xbps</code> (<code>.xbps</code>). Supported architectures are <code>arm64</code>/<code>aarch64</code>, <code>amd64</code>/<code>x86_64</code>, and <code>armhf</code>/<code>armv7l</code>. The GUI package installs the <code>chessburn</code> command, icon, and desktop entry; the TUI package installs <code>chessburn-tui</code>. Generated APKs are unsigned, so install them locally with <code>apk add --allow-untrusted</code>; sign them with the distro key for official distribution. <code>VERSION</code>, <code>REVISION</code>, <code>MAINTAINER</code>, and <code>OUT_DIR</code> can be set in the environment. The site itself does not host chessburn binaries.</p>
+
+        <h2>GUI walkthrough</h2>
+        <h3>Start page</h3>
+        <ul>
+          <li><strong>1. Package</strong>: <strong>Choose ZIP package</strong> opens a file picker. The selected filename and size are shown in the frame.</li>
+          <li><strong>2. Connected device</strong>: lists ADB devices in a dropdown with a <strong>Refresh</strong> button. A separate fastboot dropdown enables <strong>Reboot to recovery</strong> and <strong>Reboot to Android</strong> when a fastboot device is present.</li>
+          <li><strong>Automatic download</strong>: when the catalog is loaded and an ADB device is connected, <strong>Download latest package for this device</strong> matches the device codename, downloads the latest release's system package, verifies its SHA-256, and selects it. The status prevents use if there is no catalog, no connected Android device, or no matching release.</li>
+          <li>The page advances to confirmation only when a package and target device are available.</li>
+        </ul>
+        <h3>Confirm package and device</h3>
+        <p>Shows the selected package name, size, SHA-256, and target device. Check them against the device page and downloads page. <strong>Back</strong> returns to the Start page; <strong>Continue to recovery</strong> is enabled only with a target device.</p>
+        <h3>Recovery and ADB sideload</h3>
+        <p>Displays the sideload summary and recovery steps, the target package and device, and the detected ADB state. <strong>Check sideload</strong> refreshes the detection. <strong>Install now</strong> is enabled only when the target serial is in <code>sideload</code> state; clicking it starts <code>adb sideload</code> for the displayed package and device with no additional prompt. If the target is in fastboot instead, <strong>Fastboot: reboot to recovery</strong> is enabled and installation stays disabled.</p>
+        <p>After a sideload finishes, chessburn reports that the command completed and reminds you to verify the result on the device screen. It keeps the tail of the command output visible. Errors are shown in the status area and the install button state is updated.</p>
+        <h3>Footer controls</h3>
+        <ul>
+          <li><strong>Guides</strong> opens a scrollable window with six sections: Before you start, ADB, Fastboot / bootloader, Recovery sideload, If the device is not detected, and Safety. Press <code>Esc</code> or <strong>Close</strong> to return.</li>
+          <li><strong>Dark mode</strong> / <strong>Light mode</strong> switches the palette, including open guide windows. The preference is stored in <code>$XDG_CONFIG_HOME/chessburn/settings.json</code>, or <code>~/.config/chessburn/settings.json</code> when <code>XDG_CONFIG_HOME</code> is unset.</li>
+        </ul>
+
+        <h2>TUI controls</h2>
+        <p>The TUI mirrors the same detection, catalog, package selection, recovery, and fastboot logic without needing a graphical session:</p>
+        <pre><code>python3 tui/main.py
+# or, when the package is installed:
+chessburn-tui</code></pre>
+        <ul>
+          <li><strong>Navigation:</strong> <code>Up</code>/<code>Down</code> or <code>k</code>/<code>j</code> moves the selection; <code>Enter</code> or <code>Space</code> runs the selected action.</li>
+          <li><strong>Global:</strong> <code>r</code> refreshes devices, <code>g</code>/<code>G</code>/<code>?</code> opens guides, <code>Esc</code> or <code>b</code> goes back, and <code>q</code> quits.</li>
+          <li><strong>Confirmation and prompts:</strong> type a ZIP path or value and press <code>Enter</code>; <code>Esc</code> cancels. Backspace edits the input. Confirmation screens require an explicit <code>Enter</code>; <code>Esc</code>/<code>b</code> cancels.</li>
+          <li><strong>Guides:</strong> <code>Up</code>/<code>Down</code> or <code>k</code>/<code>j</code> scrolls; <code>PgUp</code>/<code>PgDn</code> or <code>Space</code> pages; <code>Home</code>/<code>End</code> jumps; <code>Esc</code>, <code>q</code>, or <code>b</code> closes.</li>
+        </ul>
+        <p>Main actions include choosing a ZIP, downloading the latest package for the ADB device, fastboot reboot to recovery or Android, and opening guides. The recovery screen offers <strong>Check sideload</strong>, <strong>Install now</strong>, <strong>Guides</strong>, and <strong>Back</strong> (shortcuts <code>c</code> and <code>i</code>). Unlike the GUI, the TUI keeps <strong>Install now</strong> in the list at all times, so run <strong>Check sideload</strong> and confirm the ready status before choosing it.</p>
+
+        <h2>catalog, downloads, and cache</h2>
+        <p>By default chessburn reads <code>https://chessdr0id.github.io/api/v1/devices.json</code>. The index lists devices with <code>codename</code>, <code>name</code>, <code>arch</code>, <code>latest</code> release summary, and a per-device JSON <code>url</code>. Each device JSON includes releases and files with <code>name</code>, <code>type</code>, <code>sha256</code>, and <code>url</code>. The parser also accepts an embedded device list or embedded releases in the index.</p>
+        <p>Automatic download matches the connected Android device using <code>ro.product.device</code> (codename), then fetches the latest release's <code>system package</code>. The app computes and verifies SHA-256 before selecting the file. Downloads are saved to <code>~/.cache/chessburn</code>, or <code>CHESSBURN_CACHE</code> when set. If the catalog or network is unavailable, manual ZIP selection still works.</p>
+
+        <h2>safety and behavior</h2>
+        <ul>
+          <li>Only an explicitly started <code>adb sideload</code> modifies the device. The GUI gates <strong>Install now</strong> on sideload state; the TUI requires selecting it on the recovery screen. chessburn does not wipe data and does not flash partitions over fastboot.</li>
+          <li>Fastboot actions only run <code>fastboot reboot</code> or <code>fastboot reboot recovery</code> after confirmation. If recovery reboot is unsupported, the app tells you to use the bootloader volume keys.</li>
+          <li>Do not unplug the device during sideload. A completed command is not proof of success; check the device screen and the recovery/installer messages.</li>
+          <li>Verify the package matches the exact codename and compatible ROM. Flashing the wrong package can damage the device.</li>
+        </ul>
+
+        <h2>troubleshooting</h2>
+        <ul>
+          <li><strong>No ADB device:</strong> enable USB debugging, approve the RSA prompt, try another cable or port, run <code>adb devices -l</code>, and refresh. In recovery, start ADB sideload mode first; the state must be <code>sideload</code>.</li>
+          <li><strong>ADB is stuck:</strong> run <code>adb kill-server</code>, then <code>adb start-server</code>, reconnect, and refresh. On Windows install the vendor USB driver; on Linux check USB permissions.</li>
+          <li><strong>Automatic download unavailable:</strong> confirm the device is visible as an ADB device in Android mode and the catalog loads. Otherwise download the ZIP from the <a href="downloads/">downloads page</a> and choose it manually.</li>
+          <li><strong>Install now stays disabled:</strong> check the detected state. If it is <code>device</code>, <code>recovery</code>, or <code>unauthorized</code>, enter the recovery's sideload screen and check again. If it is fastboot, reboot to recovery first.</li>
+          <li><strong>Fastboot reboot fails:</strong> use the bootloader's volume keys to select Recovery mode, or reboot to Android from the bootloader. See the built-in <strong>Guides</strong> window.</li>
+          <li><strong>Theme or settings not saved:</strong> check that <code>~/.config/chessburn</code> (or <code>$XDG_CONFIG_HOME/chessburn</code>) is writable.</li>
+        </ul>
+
+        <h2>related pages</h2>
+        <ul>
+          <li><a href="install.html">Install guide: sideload a chessdr0id package with chessburn</a></li>
+          <li><a href="downloads/">Downloads by device</a></li>
+          <li><a href="build.html">Build guide for chessbu1ld</a></li>
+          <li><a href="https://github.com/chessdr0id/chessburn" rel="noopener noreferrer">chessburn source on GitHub</a></li>
+        </ul>
+      </div>
+      <footer><span>© chessdr0id wiki</span><span>Reference manual for chessburn.</span><a href="https://github.com/chessdr0id/chessburn/issues" rel="noopener noreferrer">Report issue ↗</a></footer>
+    </article>
+  </main>
+  <script src="app.js?v=5" defer></script>
+</body>
+</html>

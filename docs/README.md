@@ -17,6 +17,8 @@ Static wiki with hardware and community software references for harpia (moto g4 
 - `devices/montana.html`: moto g5s specifications and development references.
 - `devices/sanders.html`: moto g5s plus specifications and development references.
 - `build.html`: how to build chessdr0id packages with chessbu1ld.
+- `install.html`: how to sideload chessdr0id packages on Android with chessburn, including recovery, fastboot, and troubleshooting.
+- `manual.html`: chessburn manual for the desktop GUI and terminal TUI, including controls, catalog downloads, cache paths, safety, and packaging.
 - `blog/index.html` + `blog/*.md` + `blog/posts.txt`: markdown posts with `Author`, `Name`, and `Date` front matter, listed one filename per line.
 - `style.css` e `app.js`: layout responsivo e XML-driven device catalog.
 - `downloads/device/devices.xml` e `devices_info.xml`: device list, metadata, and published file list.

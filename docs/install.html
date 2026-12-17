@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to sideload chessdr0id packages on Android devices with chessburn, including recovery, fastboot, and troubleshooting steps.">
+  <title>Install guide — chessdr0id wiki</title>
+  <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">c.</span><span>chessdr0id<span class="muted"> wiki</span></span></a><nav><a href="index.html">devices</a><a href="downloads/">downloads</a><a href="build.html">build</a><a class="active" href="install.html">install</a><a href="manual.html">manual</a><a href="blog/">blog</a><a href="index.html#about">about</a></nav></header>
+  <main class="layout">
+    <aside class="sidebar"><p class="eyebrow">community wiki</p><h2>install</h2><a class="side-link" href="index.html">all devices</a><a class="side-link" href="downloads/">downloads</a><a class="side-link" href="build.html">build guide</a><a class="side-link selected" href="install.html">install with chessburn</a><a class="side-link" href="manual.html">chessburn manual</a><div class="side-note">sideload safely<br>check device and SHA-256</div></aside>
+    <article class="content">
+      <div class="crumb"><a href="index.html">wiki</a> <span>/</span> install</div>
+      <section class="section-head"><div><p class="eyebrow">recovery sideload</p><h2>install with chessburn</h2></div></section>
+      <div class="prose">
+        <div class="notice warn"><strong>Read first:</strong> chessburn sends an <code>adb sideload</code> command only when you explicitly start the install; in the GUI the install button unlocks only while the device is in sideload state. It does not wipe data and does not flash partitions over fastboot. Confirm your exact model and codename, install a compatible ROM first, and never sideload a package built for another device.</div>
+
+        <h2>before you start</h2>
+        <ul>
+          <li>Check your model number and codename on the <a href="index.html">device pages</a>. The package filename and target device must match that codename.</li>
+          <li>Match the Android version. chessdr0id 2.0 (Gambit) targets Android 8.0–8.1 / LineageOS 15.1 (API 26–27); official and unofficial ROMs are accepted. 1.0 (Opening Move, API 24–25) is deprecated. <code>merlin</code> is experimental and requires a compatible Android 8.x ROM.</li>
+          <li>Install the compatible ROM and a custom recovery such as TWRP or LineageOS Recovery before installing a chessdr0id package.</li>
+          <li>On the host, install Python 3.10+ and Android SDK Platform-Tools (<code>adb</code> on <code>PATH</code>; <code>fastboot</code> is optional for detection and reboots). The GUI also needs Tkinter; there are no external Python dependencies. On Android/Termux, run the GUI through an X11 server such as termux-x11, or use the TUI.</li>
+          <li>Back up important data, charge the device, and use a reliable USB data cable.</li>
+        </ul>
+
+        <h2>get chessburn and a package</h2>
+        <p>Get chessburn from <a href="https://github.com/chessdr0id/chessburn" rel="noopener noreferrer">github.com/chessdr0id/chessburn</a> and start it from source, or install a locally built package (see the <a href="manual.html">chessburn manual</a> for packaging):</p>
+        <pre><code>git clone https://github.com/chessdr0id/chessburn
+cd chessburn
+python3 main.py
+# terminal-only client:
+python3 tui/main.py</code></pre>
+        <p>Download the matching ZIP from the <a href="downloads/">downloads page</a>, or let chessburn download the latest package for a connected Android device. Keep the published SHA-256 nearby so you can verify the file.</p>
+
+        <h2>prepare the device</h2>
+        <ol>
+          <li>Enable Developer options and USB debugging in Android. Connect the device and approve the RSA USB debugging prompt.</li>
+          <li>Confirm the host sees the device in Android mode: <code>adb devices</code> should list it as <code>device</code>.</li>
+          <li>Reboot into your custom recovery with <code>adb reboot recovery</code>, the recovery's own reboot option, or the hardware key combination for your model.</li>
+        </ol>
+
+        <h2>install the package</h2>
+        <ol>
+          <li>In chessburn's <strong>1. Package</strong> section, click <strong>Choose ZIP package</strong> and select the downloaded ZIP. Alternatively, with the device connected in Android mode, click <strong>Download latest package for this device</strong> to fetch the matching release from the catalog.</li>
+          <li>Review the <strong>Confirm package and device</strong> screen. Check the filename, size, SHA-256, and target device. Click <strong>Continue to recovery</strong> only when all of them match.</li>
+          <li>On the device, start sideload mode: in TWRP open <strong>Advanced → ADB Sideload</strong> and swipe to start; in LineageOS Recovery open <strong>Apply update → Apply from ADB</strong>. Leave the device on that screen.</li>
+          <li>In chessburn click <strong>Check sideload</strong>. The app must report <strong>Device is in sideload mode. Ready to install.</strong> If it says the device is missing or in another state, fix that first. In the GUI, <strong>Install now</strong> stays disabled until the target is in sideload state; in the TUI, <strong>Install now</strong> is always listed, so wait for the ready status before choosing it.</li>
+          <li>Click <strong>Install now</strong> to start the sideload. The GUI only enables it in sideload state, while the TUI runs the selected Install now action directly, so check the state first. Keep the USB cable connected and wait until both chessburn and the device finish. Do not unplug the device during the sideload.</li>
+          <li>Read the device screen. A finished sideload message in chessburn means the command completed, not that the package succeeded by itself. The package installer may ask about the wallpaper using Volume Up (yes) / Volume Down (no); follow its on-screen prompts.</li>
+          <li>Reboot to system. The first boot can take a while. To remove a package, sideload its matching <code>uninstall</code> ZIP from the downloads page with the same flow.</li>
+        </ol>
+
+        <h2>if the device is in fastboot</h2>
+        <p>If the device booted to the bootloader instead of Android or recovery, the Start page lists it under <strong>Fastboot device</strong> and enables <strong>Reboot to recovery</strong> and <strong>Reboot to Android</strong>. The recovery page also offers <strong>Fastboot: reboot to recovery</strong>. These buttons ask for confirmation first and only run a fastboot reboot; they do not flash partitions.</p>
+        <p>If <code>fastboot reboot recovery</code> is not supported, use the bootloader's volume keys to highlight <strong>Recovery mode</strong> and press Power to confirm. On many Motorola devices the bootloader opens by holding Volume Down + Power while powered off.</p>
+
+        <h2>if the device is not detected</h2>
+        <ul>
+          <li>Run <code>adb devices -l</code> and confirm the state. <code>unauthorized</code> means the RSA prompt has not been approved; <code>sideload</code> is the state chessburn needs during installation.</li>
+          <li>If ADB is stuck, run <code>adb kill-server</code> then <code>adb start-server</code>, reconnect the cable, and click <strong>Refresh</strong> or press <code>r</code> in the TUI.</li>
+          <li>Try another USB cable or port. On Windows install the correct USB driver; on Linux ensure your user has permission to access the device.</li>
+          <li>In recovery, make sure the sideload screen is actually active. In fastboot, confirm <code>fastboot devices</code> lists the serial and use the app's reboot buttons if needed.</li>
+          <li>Open the built-in <strong>Guides</strong> window in the GUI or press <code>g</code> / <code>?</code> in the TUI for ADB, fastboot, recovery, and safety notes.</li>
+        </ul>
+
+        <h2>next</h2>
+        <p>Read the <a href="manual.html">chessburn manual</a> for GUI controls, TUI keys, catalog behavior, cache paths, themes, and packaging. See the <a href="build.html">build guide</a> to compile your own chessdr0id package.</p>
+      </div>
+      <footer><span>© chessdr0id wiki</span><span>Install notes for chessburn.</span><a href="https://github.com/chessdr0id/chessbu1ld/issues" rel="noopener noreferrer">Report issue ↗</a></footer>
+    </article>
+  </main>
+  <script src="app.js?v=5" defer></script>
+</body>
+</html>
