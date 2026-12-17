@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "codename": "potter",
+  "name": "Motorola Moto G5 Plus",
+  "models": [
+    "XT1680",
+    "XT1681",
+    "XT1682",
+    "XT1683",
+    "XT1684",
+    "XT1685",
+    "XT1686",
+    "XT1687"
+  ],
+  "year": 2017,
+  "arch": "arm64",
+  "api": "26–27",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Moto_G5_Plus.png",
+  "description": "Snapdragon 625 · 2/3/4 GB RAM · 5.2-inch 1080p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-potter",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-potter.zip",
+          "type": "system package",
+          "size": 19669683,
+          "sha256": "d5d034987407a2fba6e7809fcf3dae5a9e523b992558efb521eacb139c323947",
+          "url": "https://chessdr0id.github.io/downloads/device/potter/chessdr0id-2.0-20261216-potter.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-potter-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2213,
+          "sha256": "c53a85c339fed55b577d71537ea2fedb457e69a2e5ca9b9443c77ba6518b50e5",
+          "url": "https://chessdr0id.github.io/downloads/device/potter/chessdr0id-2.0-20261216-potter-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-potter",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-potter"
+}

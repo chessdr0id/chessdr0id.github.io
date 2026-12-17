@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "codename": "cedric",
+  "name": "Motorola Moto G5",
+  "models": [
+    "XT1670",
+    "XT1671",
+    "XT1672",
+    "XT1675",
+    "XT1676",
+    "XT1677"
+  ],
+  "year": 2017,
+  "arch": "arm64",
+  "api": "26–27",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/cedric.png",
+  "description": "Snapdragon 430 · 2/3 GB RAM · 5.0-inch 1080p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-cedric",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-cedric.zip",
+          "type": "system package",
+          "size": 19669674,
+          "sha256": "e5283a476c225b3090801f2a83ef6fa7139cc09fa85c646b4d1b20f0dda876ff",
+          "url": "https://chessdr0id.github.io/downloads/device/cedric/chessdr0id-2.0-20261216-cedric.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-cedric-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2209,
+          "sha256": "d07d33599b17d8d71340bd0e0ef469d8c41b9fb2bb0c384ec67807d238d23da1",
+          "url": "https://chessdr0id.github.io/downloads/device/cedric/chessdr0id-2.0-20261216-cedric-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-cedric",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-cedric"
+}

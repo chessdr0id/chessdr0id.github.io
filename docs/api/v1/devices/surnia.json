@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "codename": "surnia",
+  "name": "Motorola Moto E LTE (2015)",
+  "models": [
+    "XT1514",
+    "XT1521",
+    "XT1523",
+    "XT1524",
+    "XT1526",
+    "XT1527"
+  ],
+  "year": 2015,
+  "arch": "armv7",
+  "api": "24–25",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/otus.png?v=2",
+  "description": "Snapdragon 410 · 1 GB RAM · 4.5-inch 540p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-surnia",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-surnia.zip",
+          "type": "system package",
+          "size": 15926456,
+          "sha256": "4903cdbb8626f92dd40e9afd2569ecfecac95c71c297e26a50e0d435fe4bc18b",
+          "url": "https://chessdr0id.github.io/downloads/device/surnia/chessdr0id-2.0-20261216-surnia.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-surnia-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2214,
+          "sha256": "bc80e8397623930ac8467f8ceae95a0fe83777283e46a191bafb0a1a03f9d907",
+          "url": "https://chessdr0id.github.io/downloads/device/surnia/chessdr0id-2.0-20261216-surnia-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-surnia",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-14",
+      "build": "chessdr0id-1.0-20261214-surnia",
+      "files": [
+        {
+          "name": "chessdr0id-1.0-20261214-surnia.zip",
+          "type": "system package",
+          "size": 15855997,
+          "sha256": "3afd61b7e8ebf2a2cd8270e6000d91b3d3fb2fe667d4f11166ddc770d3a74e4c",
+          "url": "https://chessdr0id.github.io/downloads/device/surnia/chessdr0id-1.0-20261214-surnia.zip"
+        },
+        {
+          "name": "chessdr0id-1.0-20261214-surnia-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2217,
+          "sha256": "33ef9132f4ab1148ee4a3f991b49e7064bc0f57ffab89004a3cf874c5abf2e62",
+          "url": "https://chessdr0id.github.io/downloads/device/surnia/chessdr0id-1.0-20261214-surnia-uninstall.zip"
+        }
+      ],
+      "version_code": 1,
+      "build_id": "chess1.0-20261214-NIGHTLY-surnia",
+      "release_name": "Opening Move (O)",
+      "min_sdk": 24,
+      "max_sdk": 25,
+      "bootanimation": true,
+      "fdroid": true,
+      "google_sans": true,
+      "theme": false,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-surnia"
+}

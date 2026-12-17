@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "codename": "lux",
+  "name": "Motorola Moto X Play",
+  "models": [
+    "XT1562",
+    "XT1563"
+  ],
+  "year": 2015,
+  "arch": "armv7",
+  "api": "24–25",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/lux.png",
+  "description": "Snapdragon 615 · 2 GB RAM · 5.5-inch 1080p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-lux",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-lux.zip",
+          "type": "system package",
+          "size": 19669670,
+          "sha256": "58a2da3f16d0abd39b0c8cb274df5147428e03018b8461847dcd3d985d20b06c",
+          "url": "https://chessdr0id.github.io/downloads/device/lux/chessdr0id-2.0-20261216-lux.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-lux-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2209,
+          "sha256": "c210b9532899922039957aa8b2f89a3fe4b3ced5aefd8d02befea1a11d864cdb",
+          "url": "https://chessdr0id.github.io/downloads/device/lux/chessdr0id-2.0-20261216-lux-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-lux",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-14",
+      "build": "chessdr0id-1.0-20261214-lux",
+      "files": [
+        {
+          "name": "chessdr0id-1.0-20261214-lux.zip",
+          "type": "system package",
+          "size": 19599209,
+          "sha256": "a58fd4e5a6553c57eeed9f18c3efba1adb67a4df2eddc4e61a245f7a96f77662",
+          "url": "https://chessdr0id.github.io/downloads/device/lux/chessdr0id-1.0-20261214-lux.zip"
+        },
+        {
+          "name": "chessdr0id-1.0-20261214-lux-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2212,
+          "sha256": "e25af4a6040c6ef3627a7cff9fb6fd923a54e44325d9c63cd725145f43bf079e",
+          "url": "https://chessdr0id.github.io/downloads/device/lux/chessdr0id-1.0-20261214-lux-uninstall.zip"
+        }
+      ],
+      "version_code": 1,
+      "build_id": "chess1.0-20261214-NIGHTLY-lux",
+      "release_name": "Opening Move (O)",
+      "min_sdk": 24,
+      "max_sdk": 25,
+      "bootanimation": true,
+      "fdroid": true,
+      "google_sans": true,
+      "theme": false,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-lux"
+}

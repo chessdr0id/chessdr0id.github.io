@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "codename": "otus",
+  "name": "Motorola Moto E 3G (2015)",
+  "models": [
+    "XT1505",
+    "XT1506",
+    "XT1511"
+  ],
+  "year": 2015,
+  "arch": "armv7",
+  "api": "24–25",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/otus.png",
+  "description": "Snapdragon 200 · 1 GB RAM · 4.5-inch 540p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-otus",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-otus.zip",
+          "type": "system package",
+          "size": 15926462,
+          "sha256": "6d0b6b03db416ac9d51a82094442c0064be024b9c6f310313cbba6d149ad85bc",
+          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-2.0-20261216-otus.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-otus-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2215,
+          "sha256": "62049a6dbff1759485965365d9a476aaa3c2b5cf144ba71673a1e2a1dd8103a1",
+          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-2.0-20261216-otus-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-otus",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-14",
+      "build": "chessdr0id-1.0-20261214-otus",
+      "files": [
+        {
+          "name": "chessdr0id-1.0-20261214-otus.zip",
+          "type": "system package",
+          "size": 15856001,
+          "sha256": "f90418e199bd606447dbde5a207ed8c0d01155cf0522812378ac77d8ba16aff2",
+          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-1.0-20261214-otus.zip"
+        },
+        {
+          "name": "chessdr0id-1.0-20261214-otus-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2219,
+          "sha256": "ce97a4058ccd9095e644ebd9f631970cd3069fecbde47a6a9e4aad8948d1461c",
+          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-1.0-20261214-otus-uninstall.zip"
+        }
+      ],
+      "version_code": 1,
+      "build_id": "chess1.0-20261214-NIGHTLY-otus",
+      "release_name": "Opening Move (O)",
+      "min_sdk": 24,
+      "max_sdk": 25,
+      "bootanimation": true,
+      "fdroid": true,
+      "google_sans": true,
+      "theme": false,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-otus"
+}

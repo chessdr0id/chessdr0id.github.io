@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "codename": "harpia",
+  "name": "Motorola Moto G4 Play",
+  "models": [
+    "XT1600",
+    "XT1601",
+    "XT1602",
+    "XT1603",
+    "XT1604",
+    "XT1607"
+  ],
+  "year": 2016,
+  "arch": "armv7",
+  "api": "24–25",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/harpia.png",
+  "description": "Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-harpia",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-harpia.zip",
+          "type": "system package",
+          "size": 16964304,
+          "sha256": "0c7ab1e260405b5a5e207809667dd23ab1e9c4360ea957c613c749a0fc08a620",
+          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-2.0-20261216-harpia.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-harpia-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2212,
+          "sha256": "39a69e570c5ef64620eefa1877a12aa45efc5624e1b2b9facdc32505ce1da042",
+          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-2.0-20261216-harpia-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-harpia",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-14",
+      "build": "chessdr0id-1.0-20261214-harpia",
+      "files": [
+        {
+          "name": "chessdr0id-1.0-20261214-harpia.zip",
+          "type": "system package",
+          "size": 16893845,
+          "sha256": "e9ffa449630616a1802fcbb71dad1fb2300a7694d3752264aee8df01a2a4dc88",
+          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-1.0-20261214-harpia.zip"
+        },
+        {
+          "name": "chessdr0id-1.0-20261214-harpia-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2216,
+          "sha256": "2511e0a90ad7cfd978956c1ff3d2414c915c6fc53d5358778ede13042b7e294b",
+          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-1.0-20261214-harpia-uninstall.zip"
+        }
+      ],
+      "version_code": 1,
+      "build_id": "chess1.0-20261214-NIGHTLY-harpia",
+      "release_name": "Opening Move (O)",
+      "min_sdk": 24,
+      "max_sdk": 25,
+      "bootanimation": true,
+      "fdroid": true,
+      "google_sans": true,
+      "theme": false,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-harpia"
+}

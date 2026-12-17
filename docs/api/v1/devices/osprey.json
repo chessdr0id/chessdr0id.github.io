@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "codename": "osprey",
+  "name": "Motorola Moto G (2015)",
+  "models": [
+    "XT1540",
+    "XT1541",
+    "XT1542",
+    "XT1543",
+    "XT1544",
+    "XT1548",
+    "XT1550"
+  ],
+  "year": 2015,
+  "arch": "armv7",
+  "api": "24–25",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/osprey.png",
+  "description": "Snapdragon 410 · 1/2 GB RAM · 5-inch 720p IPS LCD",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-osprey",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-osprey.zip",
+          "type": "system package",
+          "size": 16964308,
+          "sha256": "aaa0c0973c6383fd0fee60368155b5d7aa299d9ce553ec9430220b69bcae2a7b",
+          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-2.0-20261216-osprey.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-osprey-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2215,
+          "sha256": "606beee4f98f15eca23097043246796c467c467340e7470b3b737187fa3c0773",
+          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-2.0-20261216-osprey-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-osprey",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-14",
+      "build": "chessdr0id-1.0-20261214-osprey",
+      "files": [
+        {
+          "name": "chessdr0id-1.0-20261214-osprey.zip",
+          "type": "system package",
+          "size": 16893847,
+          "sha256": "3d0fb26edd80aa433852ca8d2b81052a81da136d2528e63fa5ea21c43b193727",
+          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-1.0-20261214-osprey.zip"
+        },
+        {
+          "name": "chessdr0id-1.0-20261214-osprey-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2219,
+          "sha256": "676b9bf11f2d86d068b3efcec052846f97d3b9257a9473ed68bc1d969582d44d",
+          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-1.0-20261214-osprey-uninstall.zip"
+        }
+      ],
+      "version_code": 1,
+      "build_id": "chess1.0-20261214-NIGHTLY-osprey",
+      "release_name": "Opening Move (O)",
+      "min_sdk": 24,
+      "max_sdk": 25,
+      "bootanimation": true,
+      "fdroid": true,
+      "google_sans": true,
+      "theme": false,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-osprey"
+}

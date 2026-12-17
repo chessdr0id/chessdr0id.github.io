@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "generated": "2026-12-17T03:49:45Z",
+  "count": 11,
+  "devices": [
+    {
+      "codename": "harpia",
+      "name": "Motorola Moto G4 Play",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-harpia"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/harpia.json"
+    },
+    {
+      "codename": "athene",
+      "name": "Motorola Moto G4 / G4 Plus",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-athene"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/athene.json"
+    },
+    {
+      "codename": "osprey",
+      "name": "Motorola Moto G (2015)",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-osprey"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/osprey.json"
+    },
+    {
+      "codename": "surnia",
+      "name": "Motorola Moto E LTE (2015)",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-surnia"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/surnia.json"
+    },
+    {
+      "codename": "otus",
+      "name": "Motorola Moto E 3G (2015)",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-otus"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/otus.json"
+    },
+    {
+      "codename": "merlin",
+      "name": "Motorola Moto G3 Turbo",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-merlin"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/merlin.json"
+    },
+    {
+      "codename": "lux",
+      "name": "Motorola Moto X Play",
+      "arch": "armv7",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-lux"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/lux.json"
+    },
+    {
+      "codename": "cedric",
+      "name": "Motorola Moto G5",
+      "arch": "arm64",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-cedric"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/cedric.json"
+    },
+    {
+      "codename": "potter",
+      "name": "Motorola Moto G5 Plus",
+      "arch": "arm64",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-potter"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/potter.json"
+    },
+    {
+      "codename": "montana",
+      "name": "Motorola Moto G5S",
+      "arch": "arm64",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-montana"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/montana.json"
+    },
+    {
+      "codename": "sanders",
+      "name": "Motorola Moto G5S Plus",
+      "arch": "arm64",
+      "latest": {
+        "version": "2.0",
+        "date": "2026-12-16",
+        "build": "chessdr0id-2.0-20261216-sanders"
+      },
+      "url": "https://chessdr0id.github.io/api/v1/devices/sanders.json"
+    }
+  ]
+}

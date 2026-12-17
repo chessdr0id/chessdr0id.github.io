@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "codename": "merlin",
+  "name": "Motorola Moto G3 Turbo",
+  "models": [
+    "XT1556",
+    "XT1557"
+  ],
+  "year": 2015,
+  "arch": "armv7",
+  "api": "24–25",
+  "image": "https://lineageos.github.io/lineage_wiki/images/devices/merlin.png",
+  "description": "Snapdragon 615 · 2 GB RAM · 5-inch 720p IPS LCD · experimental 2.0",
+  "maintainer": "bangkkuser",
+  "releases": [
+    {
+      "version": "2.0",
+      "date": "2026-12-16",
+      "build": "chessdr0id-2.0-20261216-merlin",
+      "files": [
+        {
+          "name": "chessdr0id-2.0-20261216-merlin.zip",
+          "type": "system package",
+          "size": 16964311,
+          "sha256": "bcf6f2423fcf1a8202178296e88608c498657a4402ab7e2b08850bd3faacefb3",
+          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-2.0-20261216-merlin.zip"
+        },
+        {
+          "name": "chessdr0id-2.0-20261216-merlin-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2212,
+          "sha256": "0aeb3fb819feff8ab7c15f70ad39c58b280156e3b6bb8dffd23568b0f9320011",
+          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-2.0-20261216-merlin-uninstall.zip"
+        }
+      ],
+      "version_code": 2,
+      "build_id": "chess2.0-20261216-NIGHTLY-merlin",
+      "release_name": "Gambit (G)",
+      "min_sdk": 26,
+      "max_sdk": 27,
+      "bootanimation": true,
+      "app": true,
+      "app_version": "2.0",
+      "fdroid": true,
+      "google_sans": true,
+      "theme": true,
+      "wallpaper": true
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-14",
+      "build": "chessdr0id-1.0-20261214-merlin",
+      "files": [
+        {
+          "name": "chessdr0id-1.0-20261214-merlin.zip",
+          "type": "system package",
+          "size": 16893848,
+          "sha256": "8df2b68f67703bcaabc50003ba0472a5b4716b329750044b33a97c6499486a18",
+          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-1.0-20261214-merlin.zip"
+        },
+        {
+          "name": "chessdr0id-1.0-20261214-merlin-uninstall.zip",
+          "type": "uninstaller",
+          "size": 2216,
+          "sha256": "b4fd4fc4ff0420cf8f944a3157f369d9e20eb3c8e79cf2117283baf0b8f9356b",
+          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-1.0-20261214-merlin-uninstall.zip"
+        }
+      ],
+      "version_code": 1,
+      "build_id": "chess1.0-20261214-NIGHTLY-merlin",
+      "release_name": "Opening Move (O)",
+      "min_sdk": 24,
+      "max_sdk": 25,
+      "bootanimation": true,
+      "fdroid": true,
+      "google_sans": true,
+      "theme": false,
+      "wallpaper": true
+    }
+  ],
+  "latest": "chessdr0id-2.0-20261216-merlin"
+}
