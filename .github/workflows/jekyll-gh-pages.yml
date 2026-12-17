@@ -35,14 +35,14 @@ jobs:
         with:
           source: ./docs
           destination: ./_site
-      - name: Assemble split downloads
-        run: bash scripts/assemble-downloads.sh
       - name: Copy raw blog markdown
         run: |
           sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/blog
           cp docs/blog/*.md _site/blog/
           ls docs/blog/*.md | xargs -n1 basename | sort > _site/blog/posts.txt
+      - name: Assemble split downloads
+        run: bash scripts/assemble-downloads.sh
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
