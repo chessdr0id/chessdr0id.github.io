@@ -170,6 +170,10 @@ footer a:hover{text-decoration:underline}
 .spec-box div{padding:9px 0;border-top:1px solid var(--line)}
 .spec-box dt{font:400 9px var(--font-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
 .spec-box dd{margin:0;font-size:11.5px;color:var(--ink)}
+.maintainer{display:inline-flex;align-items:center;gap:7px}
+.maintainer-avatar{width:20px;height:20px;flex:none;border:1px solid var(--line);border-radius:50%;background:var(--surface-container-high);object-fit:cover}
+.card-specs .maintainer-avatar{width:16px;height:16px}
+.download-device-head .maintainer-avatar{width:18px;height:18px}
 .source-list a{color:var(--primary)}
 .back{display:inline-flex;align-items:center;margin-bottom:18px;padding:7px 12px;border-radius:var(--shape-full);color:var(--muted);text-decoration:none;font:400 10px var(--font-mono);transition:background .2s var(--motion),color .2s var(--motion)}
 .back:hover{background:var(--surface-container-high);color:var(--ink)}
