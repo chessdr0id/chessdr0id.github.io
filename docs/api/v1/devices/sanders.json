@@ -18,26 +18,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-sanders",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-sanders",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-sanders.zip",
+          "name": "chessdr0id-2.0-20261218-sanders.zip",
           "type": "system package",
-          "size": 19669682,
-          "sha256": "140966eb5d189be3c9f10af7dc30ba3ff580143e62a4e7fa206d41c866716ccb",
-          "url": "https://chessdr0id.github.io/downloads/device/sanders/chessdr0id-2.0-20261216-sanders.zip"
+          "size": 19669707,
+          "sha256": "06af424a097fa679112cd1eda311f24250470f611067f3b769cb459513a8e76e",
+          "url": "https://chessdr0id.github.io/downloads/device/sanders/chessdr0id-2.0-20261218-sanders.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-sanders-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-sanders-uninstall.zip",
           "type": "uninstaller",
           "size": 2214,
-          "sha256": "329f34b3ba45561cc08e4003a14752c48bf7f6f8ff7dd4da87ea8fcb10a532a5",
-          "url": "https://chessdr0id.github.io/downloads/device/sanders/chessdr0id-2.0-20261216-sanders-uninstall.zip"
+          "sha256": "fb081d07192f45e3bee37d7457d29898e81af7daa2522242fd40ae0aca9d8bee",
+          "url": "https://chessdr0id.github.io/downloads/device/sanders/chessdr0id-2.0-20261218-sanders-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-sanders",
+      "build_id": "chess2.0-20261218-NIGHTLY-sanders",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -50,5 +50,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-sanders"
+  "latest": "chessdr0id-2.0-20261218-sanders"
 }

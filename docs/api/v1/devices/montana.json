@@ -21,26 +21,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-montana",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-montana",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-montana.zip",
+          "name": "chessdr0id-2.0-20261218-montana.zip",
           "type": "system package",
-          "size": 19669680,
-          "sha256": "b40ad7798fb69c609b46451f96f0f277ce8c39a5aaf7a83c0ccc0dd47a610b91",
-          "url": "https://chessdr0id.github.io/downloads/device/montana/chessdr0id-2.0-20261216-montana.zip"
+          "size": 19669700,
+          "sha256": "2742b965316cdc51f8cace532e1242b3e9ec39c4428a0251e2aac0381e3bf1f5",
+          "url": "https://chessdr0id.github.io/downloads/device/montana/chessdr0id-2.0-20261218-montana.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-montana-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-montana-uninstall.zip",
           "type": "uninstaller",
           "size": 2209,
-          "sha256": "495be018f24c3a777f264ecdde4733c036b4c593f201fb13fe0bb532f69e5125",
-          "url": "https://chessdr0id.github.io/downloads/device/montana/chessdr0id-2.0-20261216-montana-uninstall.zip"
+          "sha256": "16ac851338ac739768972e1c66b8115c83641d67d6085a1d93524e2ec7ed01e0",
+          "url": "https://chessdr0id.github.io/downloads/device/montana/chessdr0id-2.0-20261218-montana-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-montana",
+      "build_id": "chess2.0-20261218-NIGHTLY-montana",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -53,5 +53,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-montana"
+  "latest": "chessdr0id-2.0-20261218-montana"
 }

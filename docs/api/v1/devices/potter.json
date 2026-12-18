@@ -21,26 +21,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-potter",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-potter",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-potter.zip",
+          "name": "chessdr0id-2.0-20261218-potter.zip",
           "type": "system package",
-          "size": 19669683,
-          "sha256": "d5d034987407a2fba6e7809fcf3dae5a9e523b992558efb521eacb139c323947",
-          "url": "https://chessdr0id.github.io/downloads/device/potter/chessdr0id-2.0-20261216-potter.zip"
+          "size": 19669704,
+          "sha256": "94f874e6437002d53e3e0155a2b87321afdac9dc9d31aa231b81ff7ce1bd897a",
+          "url": "https://chessdr0id.github.io/downloads/device/potter/chessdr0id-2.0-20261218-potter.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-potter-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-potter-uninstall.zip",
           "type": "uninstaller",
           "size": 2213,
-          "sha256": "c53a85c339fed55b577d71537ea2fedb457e69a2e5ca9b9443c77ba6518b50e5",
-          "url": "https://chessdr0id.github.io/downloads/device/potter/chessdr0id-2.0-20261216-potter-uninstall.zip"
+          "sha256": "a09b4a5dae5e18b06027f95efcc45e88487772077772d1c82cb48a93087b8532",
+          "url": "https://chessdr0id.github.io/downloads/device/potter/chessdr0id-2.0-20261218-potter-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-potter",
+      "build_id": "chess2.0-20261218-NIGHTLY-potter",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -53,5 +53,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-potter"
+  "latest": "chessdr0id-2.0-20261218-potter"
 }

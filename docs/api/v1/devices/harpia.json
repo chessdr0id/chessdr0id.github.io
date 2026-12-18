@@ -19,26 +19,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-harpia",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-harpia",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-harpia.zip",
+          "name": "chessdr0id-2.0-20261218-harpia.zip",
           "type": "system package",
-          "size": 16964304,
-          "sha256": "0c7ab1e260405b5a5e207809667dd23ab1e9c4360ea957c613c749a0fc08a620",
-          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-2.0-20261216-harpia.zip"
+          "size": 16964331,
+          "sha256": "976ad994a29b7cf7d19763b8f63ebca081413f7a0cc73554e6f7c42efbbc7fff",
+          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-2.0-20261218-harpia.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-harpia-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-harpia-uninstall.zip",
           "type": "uninstaller",
           "size": 2212,
-          "sha256": "39a69e570c5ef64620eefa1877a12aa45efc5624e1b2b9facdc32505ce1da042",
-          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-2.0-20261216-harpia-uninstall.zip"
+          "sha256": "f138dfa5882875678bee7acdab053ff4e40df82bfea1014934c00d747834ccdb",
+          "url": "https://chessdr0id.github.io/downloads/device/harpia/chessdr0id-2.0-20261218-harpia-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-harpia",
+      "build_id": "chess2.0-20261218-NIGHTLY-harpia",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -82,5 +82,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-harpia"
+  "latest": "chessdr0id-2.0-20261218-harpia"
 }

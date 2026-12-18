@@ -20,26 +20,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-osprey",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-osprey",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-osprey.zip",
+          "name": "chessdr0id-2.0-20261218-osprey.zip",
           "type": "system package",
-          "size": 16964308,
-          "sha256": "aaa0c0973c6383fd0fee60368155b5d7aa299d9ce553ec9430220b69bcae2a7b",
-          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-2.0-20261216-osprey.zip"
+          "size": 16964336,
+          "sha256": "35c46c2555d1ef236a9697b21a722b006fbe0231a40b15df991626576ea1303e",
+          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-2.0-20261218-osprey.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-osprey-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-osprey-uninstall.zip",
           "type": "uninstaller",
           "size": 2215,
-          "sha256": "606beee4f98f15eca23097043246796c467c467340e7470b3b737187fa3c0773",
-          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-2.0-20261216-osprey-uninstall.zip"
+          "sha256": "4806000913b6c638818615eee7aa81c36d574e27e8741d4d2669744deb1a4466",
+          "url": "https://chessdr0id.github.io/downloads/device/osprey/chessdr0id-2.0-20261218-osprey-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-osprey",
+      "build_id": "chess2.0-20261218-NIGHTLY-osprey",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -83,5 +83,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-osprey"
+  "latest": "chessdr0id-2.0-20261218-osprey"
 }

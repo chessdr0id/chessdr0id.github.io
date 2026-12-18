@@ -19,26 +19,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-cedric",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-cedric",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-cedric.zip",
+          "name": "chessdr0id-2.0-20261218-cedric.zip",
           "type": "system package",
-          "size": 19669674,
-          "sha256": "e5283a476c225b3090801f2a83ef6fa7139cc09fa85c646b4d1b20f0dda876ff",
-          "url": "https://chessdr0id.github.io/downloads/device/cedric/chessdr0id-2.0-20261216-cedric.zip"
+          "size": 19669698,
+          "sha256": "097d340bebddb5449d3b7384dc348231f9c844a8cb02f320c99bdcfae6f2e825",
+          "url": "https://chessdr0id.github.io/downloads/device/cedric/chessdr0id-2.0-20261218-cedric.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-cedric-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-cedric-uninstall.zip",
           "type": "uninstaller",
           "size": 2209,
-          "sha256": "d07d33599b17d8d71340bd0e0ef469d8c41b9fb2bb0c384ec67807d238d23da1",
-          "url": "https://chessdr0id.github.io/downloads/device/cedric/chessdr0id-2.0-20261216-cedric-uninstall.zip"
+          "sha256": "7bf981fc2aaee9ed94f7a4dce2e9d7823b635e34e22ef53c9ba74c78352ddf98",
+          "url": "https://chessdr0id.github.io/downloads/device/cedric/chessdr0id-2.0-20261218-cedric-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-cedric",
+      "build_id": "chess2.0-20261218-NIGHTLY-cedric",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -51,5 +51,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-cedric"
+  "latest": "chessdr0id-2.0-20261218-cedric"
 }

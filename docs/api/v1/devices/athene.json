@@ -22,26 +22,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-athene",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-athene",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-athene.zip",
+          "name": "chessdr0id-2.0-20261218-athene.zip",
           "type": "system package",
-          "size": 19669683,
-          "sha256": "c44f2e7ad872e55e8e976d24e5f8dee5105de85e4b1858a82f1870c18d22a212",
-          "url": "https://chessdr0id.github.io/downloads/device/athene/chessdr0id-2.0-20261216-athene.zip"
+          "size": 19669709,
+          "sha256": "3ac29a8293b1e1645c6905d774b10b1f0b40664026af1ddec1bea2b0ab839623",
+          "url": "https://chessdr0id.github.io/downloads/device/athene/chessdr0id-2.0-20261218-athene.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-athene-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-athene-uninstall.zip",
           "type": "uninstaller",
           "size": 2214,
-          "sha256": "2873e1d380734d31dc81a4f57a1ac663a6f707432ecf3ba5ddf9cd003ac64410",
-          "url": "https://chessdr0id.github.io/downloads/device/athene/chessdr0id-2.0-20261216-athene-uninstall.zip"
+          "sha256": "9b9092e587bfdbbe6ea4bd472e058c19a2cb54b0425617b8348f88b5ef464c4f",
+          "url": "https://chessdr0id.github.io/downloads/device/athene/chessdr0id-2.0-20261218-athene-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-athene",
+      "build_id": "chess2.0-20261218-NIGHTLY-athene",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -85,5 +85,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-athene"
+  "latest": "chessdr0id-2.0-20261218-athene"
 }

@@ -16,26 +16,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-otus",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-otus",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-otus.zip",
+          "name": "chessdr0id-2.0-20261218-otus.zip",
           "type": "system package",
-          "size": 15926462,
-          "sha256": "6d0b6b03db416ac9d51a82094442c0064be024b9c6f310313cbba6d149ad85bc",
-          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-2.0-20261216-otus.zip"
+          "size": 15926484,
+          "sha256": "3ce941fa3864b585caf4c06a474e074a811c62fddd08644cdcf06bb97d4f5ecb",
+          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-2.0-20261218-otus.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-otus-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-otus-uninstall.zip",
           "type": "uninstaller",
           "size": 2215,
-          "sha256": "62049a6dbff1759485965365d9a476aaa3c2b5cf144ba71673a1e2a1dd8103a1",
-          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-2.0-20261216-otus-uninstall.zip"
+          "sha256": "b0851b0671fd0109c155366ccf3ed0bf2669769db1b29420b45575788448cc88",
+          "url": "https://chessdr0id.github.io/downloads/device/otus/chessdr0id-2.0-20261218-otus-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-otus",
+      "build_id": "chess2.0-20261218-NIGHTLY-otus",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -79,5 +79,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-otus"
+  "latest": "chessdr0id-2.0-20261218-otus"
 }

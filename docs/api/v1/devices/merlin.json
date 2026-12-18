@@ -15,26 +15,26 @@
   "releases": [
     {
       "version": "2.0",
-      "date": "2026-12-16",
-      "build": "chessdr0id-2.0-20261216-merlin",
+      "date": "2026-12-18",
+      "build": "chessdr0id-2.0-20261218-merlin",
       "files": [
         {
-          "name": "chessdr0id-2.0-20261216-merlin.zip",
+          "name": "chessdr0id-2.0-20261218-merlin.zip",
           "type": "system package",
-          "size": 16964311,
-          "sha256": "bcf6f2423fcf1a8202178296e88608c498657a4402ab7e2b08850bd3faacefb3",
-          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-2.0-20261216-merlin.zip"
+          "size": 16964337,
+          "sha256": "f717a606dab0209877bce87a39ed15dadce596aa060305d4c80c569c1dcd00f7",
+          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-2.0-20261218-merlin.zip"
         },
         {
-          "name": "chessdr0id-2.0-20261216-merlin-uninstall.zip",
+          "name": "chessdr0id-2.0-20261218-merlin-uninstall.zip",
           "type": "uninstaller",
           "size": 2212,
-          "sha256": "0aeb3fb819feff8ab7c15f70ad39c58b280156e3b6bb8dffd23568b0f9320011",
-          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-2.0-20261216-merlin-uninstall.zip"
+          "sha256": "384f477e1744f6e112dcf991ee9f57a93d66c56f3966f139a73c7af7a81554bf",
+          "url": "https://chessdr0id.github.io/downloads/device/merlin/chessdr0id-2.0-20261218-merlin-uninstall.zip"
         }
       ],
       "version_code": 2,
-      "build_id": "chess2.0-20261216-NIGHTLY-merlin",
+      "build_id": "chess2.0-20261218-NIGHTLY-merlin",
       "release_name": "Gambit (G)",
       "min_sdk": 26,
       "max_sdk": 27,
@@ -78,5 +78,5 @@
       "wallpaper": true
     }
   ],
-  "latest": "chessdr0id-2.0-20261216-merlin"
+  "latest": "chessdr0id-2.0-20261218-merlin"
 }
