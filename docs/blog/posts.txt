@@ -3,3 +3,4 @@
 2026-12-16-chessdr0id-2.0-released.md
 2026-12-16-why-evert-was-dropped.md
 2026-12-17-new-chessdr0id-api.md
+2026-12-20-chessdr0id-2.1-fork-plan.md
